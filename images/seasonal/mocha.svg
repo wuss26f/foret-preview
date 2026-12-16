@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+<defs>
+<linearGradient id="ceramic" x1="0" y1="0" x2="1" y2=".1"><stop stop-color="#13382e"/><stop offset=".17" stop-color="#46765d"/><stop offset=".4" stop-color="#2c5543"/><stop offset=".72" stop-color="#204535"/><stop offset="1" stop-color="#0c281f"/></linearGradient>
+<linearGradient id="handle" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#507960"/><stop offset=".35" stop-color="#274e3d"/><stop offset=".8" stop-color="#102f25"/><stop offset="1" stop-color="#3b624c"/></linearGradient>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="#a5b79b"/><stop offset=".3" stop-color="#557b5b"/><stop offset=".65" stop-color="#244d38"/><stop offset="1" stop-color="#c9cfb1"/></linearGradient>
+<radialGradient id="coffee" cx="35%" cy="25%" r="85%"><stop stop-color="#ad7951"/><stop offset=".55" stop-color="#714227"/><stop offset="1" stop-color="#3a2016"/></radialGradient>
+<radialGradient id="foam" cx="35%" cy="25%" r="80%"><stop stop-color="#fff8e9"/><stop offset=".55" stop-color="#f5e0bd"/><stop offset=".85" stop-color="#d8b78d"/><stop offset="1" stop-color="#b88a5e"/></radialGradient>
+<linearGradient id="plate" x2="0" y2="1"><stop stop-color="#fffdf6"/><stop offset=".55" stop-color="#eee8d9"/><stop offset="1" stop-color="#c6bca9"/></linearGradient>
+<radialGradient id="shadow"><stop stop-color="#254239" stop-opacity=".24"/><stop offset="1" stop-color="#254239" stop-opacity="0"/></radialGradient>
+<linearGradient id="glaze" x2="1" y2="0"><stop stop-color="#e4edce" stop-opacity=".32"/><stop offset="1" stop-color="#e4edce" stop-opacity="0"/></linearGradient>
+<linearGradient id="steam" x2="0" y2="1"><stop stop-color="#849a90" stop-opacity=".05"/><stop offset=".45" stop-color="#82958c" stop-opacity=".8"/><stop offset="1" stop-color="#b1bcb0" stop-opacity=".3"/></linearGradient>
+<clipPath id="drink"><ellipse cx="128" cy="140" rx="69" ry="17"/></clipPath>
+<filter id="steam-soft" x="-80%" y="-35%" width="260%" height="180%"><feGaussianBlur stdDeviation=".65"/></filter>
+</defs>
+<style>
+@keyframes mocha-steam-rise{0%{opacity:0;transform:translate(0,8px) scale(.94)}25%{opacity:.55}65%{opacity:.38}100%{opacity:0;transform:translate(4px,-22px) scale(1.06)}}
+.mocha-steam{fill:none;stroke-width:3;stroke-linecap:round;transform-box:fill-box;transform-origin:center bottom;animation:mocha-steam-rise var(--steam-duration,5.5s) ease-in-out var(--steam-delay,0s) infinite}
+@media(prefers-reduced-motion:reduce){.mocha-steam{animation:none;opacity:.4;transform:none}}
+</style>
+<!-- Transparent canvas; all shading belongs to the drink, saucer, or steam. -->
+<ellipse cx="139" cy="261" rx="118" ry="17" fill="url(#shadow)"/>
+<ellipse cx="135" cy="251" rx="112" ry="17" fill="url(#plate)"/>
+<ellipse cx="132" cy="247" rx="108" ry="16" fill="#f9f6ea" stroke="#d5cdbb" stroke-width=".8"/>
+<ellipse cx="131" cy="247" rx="77" ry="10" fill="none" stroke="#dbd2c0" stroke-width="1"/>
+<ellipse cx="131" cy="247" rx="60" ry="9" fill="#40503b" opacity=".15"/>
+<!-- The open handle is drawn behind the body, with transparent negative space. -->
+<path d="M195 151C215 137 246 145 249 170C254 198 231 222 204 220L195 207C220 210 237 191 233 174C230 159 215 157 202 167Z" fill="url(#handle)" stroke="#173f2e" stroke-width="1"/>
+<path d="M207 151C230 144 245 157 245 175" fill="none" stroke="#9cb591" stroke-opacity=".6" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M214 211Q236 208 242 188" fill="none" stroke="#63876a" stroke-width="1.1" opacity=".6"/>
+<!-- Rounded glazed ceramic body. -->
+<path d="M51 139L59 220Q64 248 128 249Q187 249 195 221L204 140Z" fill="url(#ceramic)" stroke="#173c2d" stroke-width=".8"/>
+<path d="M63 154Q58 193 73 224Q78 235 94 237L87 168Z" fill="url(#glaze)"/>
+<path d="M64 160Q62 195 72 218" fill="none" stroke="#dbe8c6" stroke-opacity=".32" stroke-width="3" stroke-linecap="round"/>
+<path d="M84 239Q130 254 181 237" fill="none" stroke="#779375" stroke-opacity=".45" stroke-width="1.3"/>
+<path d="M190 167L185 214Q182 232 169 238" fill="none" stroke="#061e18" stroke-opacity=".3" stroke-width="3"/>
+<ellipse cx="128" cy="140" rx="77" ry="23" fill="url(#rim)"/>
+<ellipse cx="128" cy="140" rx="72" ry="19" fill="url(#coffee)"/>
+<ellipse cx="128" cy="139" rx="67" ry="15.4" fill="url(#foam)"/>
+<path d="M65 137Q82 121 124 125Q161 122 188 136" fill="none" stroke="#fff7e5" stroke-width="1.8" opacity=".85"/>
+<!-- Fine chocolate drizzle follows the curved foam surface. -->
+<g clip-path="url(#drink)" fill="none" stroke-linecap="round">
+<path d="M80 128Q103 135 83 142T99 151M98 126Q125 136 103 144T120 153M121 126Q148 136 126 144T143 152M144 128Q170 136 149 144T164 150M165 131Q183 138 172 145" stroke="#613720" stroke-width="1.8"/>
+<path d="M81 127Q103 134 84 141M122 125Q148 135 127 143M165 130Q183 137 173 144" stroke="#c79767" stroke-opacity=".7" stroke-width=".6"/>
+<path d="M79 143Q126 157 178 141" stroke="#fff4da" stroke-width="1" opacity=".6"/>
+</g>
+<g fill="#fff4dd" opacity=".85"><ellipse cx="74" cy="137" rx="1.4" ry=".7"/><ellipse cx="88" cy="134" rx=".8" ry=".5"/><ellipse cx="115" cy="148" rx="1.5" ry=".6"/><ellipse cx="179" cy="138" rx="1" ry=".5"/><ellipse cx="157" cy="147" rx="1.1" ry=".55"/></g>
+<path d="M56 145Q126 178 201 145" fill="none" stroke="#adc4a1" stroke-width="1.2" opacity=".7"/>
+<!-- Staggered wisps stay comfortably inside the viewBox throughout their travel. -->
+<path stroke="url(#steam)" filter="url(#steam-soft)" class="mocha-steam" style="--steam-duration:5.4s;--steam-delay:-1.8s" d="M101 117C86 103 109 91 99 75S104 49 100 40"/>
+<path stroke="url(#steam)" filter="url(#steam-soft)" class="mocha-steam" style="--steam-duration:6.6s;--steam-delay:-4.2s" d="M130 111C145 97 117 85 129 68S121 43 131 31"/>
+<path stroke="url(#steam)" filter="url(#steam-soft)" class="mocha-steam" style="--steam-duration:4.8s;--steam-delay:-.9s" d="M158 119C173 103 149 92 159 76S156 53 164 47"/>
+</svg>

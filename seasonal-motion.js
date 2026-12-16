@@ -52,7 +52,7 @@
   };
   const targets = [
     ['header', 'garland'], ['footer', 'garland'], ['.breather', 'lights'],
-    ['.visit>div:first-child', 'ornaments']
+    ['.visit>div:first-child', 'ornaments'], ['#story>div', 'mocha']
   ];
   targets.forEach(async ([selector, name]) => {
     const host = document.querySelector(selector);

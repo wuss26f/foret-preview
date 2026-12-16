@@ -25,3 +25,5 @@ Garland overlays use the same centered tile origin as the background, including 
 ## Edge snowfall
 
 `snowfall.css` and `snowfall.js` reuse the transparent original `images/seasonal/snowflake.svg` in fixed, clipped side rails. There are 12 flakes on desktop and 6 on mobile, with randomized 12–25 second falls and negative staggered starts. Only transforms animate. The layer is inert and ignores pointer events, pauses on document visibility changes, and removes flakes when reduced motion is requested. Remove the snowfall stylesheet/script tags to disable it.
+
+The stationary story illustration now uses `images/seasonal/mocha.svg`, with three staggered steam wisps, inline-enhanced by `seasonal-motion.js`. Steam remains inside its reserved SVG canvas and becomes static under reduced motion. The original `snowflake.svg` is unchanged and remains the source for edge snowfall.
