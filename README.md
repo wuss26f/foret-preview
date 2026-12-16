@@ -32,4 +32,4 @@ Snowflake size ranges remain unchanged (10–28px desktop, 10–18px mobile). Dr
 
 ## Static candy canes
 
-`candy-canes.css` places seven glossy SVG candy canes in reserved section padding and open corners on wide desktop screens, and three on mobile. Positions, sizes and angles are deterministic; canes do not animate or participate in snowfall. Every element is decorative, aria-hidden and pointer-transparent. Remove the stylesheet link and `.candy-cane` spans to remove this layer.
+Edge candy canes: `candy-canes.js` creates a deterministic, stationary arrangement scaled to page length (24–36 desktop, 12–20 mobile). Bounds are measured against content and recalculated only when page dimensions change. `candy-canes.css` keeps them inert and reserves small mobile gutters. Remove both includes to disable.
