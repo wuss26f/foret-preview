@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="54" viewBox="0 0 240 54">
+<path d="M-10 16Q60 54 120 19T250 17" fill="none" stroke="#284a3e" stroke-width="3"/>
+<g fill="none" stroke="#315c49" stroke-width="2.5" stroke-linecap="round">
+<path d="M0 22l8-16M5 24l16-13M10 26l19-9M15 28l-5 15M23 31l1 16M30 33l7 15M32 33l7-21M40 34l12-19M48 34l19-14M55 34l7 15M65 32l12 14M72 31l10-21M82 28l17-17M90 26l20-10M95 25l6 18M105 22l14 14M115 20l6-16M124 17l10-13M132 13l18-7M135 12l11 17M146 9l15 16M155 7l12-7M165 7l16-5M174 7l9 18M183 9l14 17M193 10l16-9M203 13l21-7M211 16l7 19M220 19l13 17M230 23l16-13"/>
+</g>
+<g fill="#244a39"><ellipse cx="49" cy="25" rx="5" ry="13" transform="rotate(48 49 25)"/><ellipse cx="158" cy="17" rx="4" ry="11" transform="rotate(-47 158 17)"/></g>
+<g fill="#9c3444" stroke="#fff" stroke-width=".6"><circle cx="25" cy="28" r="3.5"/><circle cx="31" cy="26" r="3"/><circle cx="29" cy="33" r="3"/><circle cx="111" cy="20" r="3.5"/><circle cx="117" cy="23" r="3"/><circle cx="113" cy="27" r="3"/><circle cx="194" cy="15" r="3.5"/><circle cx="200" cy="14" r="3"/><circle cx="198" cy="21" r="3"/></g>
+<g fill="#bb9149"><path d="M76 37l1.8 4.5 4.8.3-3.7 3 1.2 4.7-4.1-2.5-4.1 2.5 1.2-4.7-3.7-3 4.8-.3Z"/><circle cx="169" cy="31" r="4"/></g>
+</svg>
