@@ -8,8 +8,8 @@ Edit `index.html` for layout and styles, `menu-inline.js` for the displayed menu
 
 All required images, fonts, and the original menu PDF are included locally. Some gallery photos use AI-assisted clarity restoration. Confirm menu prices and opening hours with the restaurant before launch.
 
-## Removing the Christmas layer
+## Removing the festive decorations
 
-Remove the `seasonal.css` stylesheet link and the `<p class="seasonal-greeting">` element from `index.html`, then delete `seasonal.css`. All Christmas colors, evergreen sprigs, and festive details live in that stylesheet; the gallery lightbox works independently. No holiday hours, specials, or events have been added.
+Remove the `seasonal.css` stylesheet link from `index.html`, then delete `seasonal.css` and `images/seasonal/`. All decorations are CSS backgrounds in their own layout space. There is no added seasonal wording, animation, or holiday business information. The gallery lightbox and footer logo work independently.
 
 Footer logo: `images/foret-flg-footer.svg` is a vector export of page 1 of the supplied original `images/foret_flg_finals.pdf`. The complete black Forêt FLG design is preserved; header branding uses its existing asset.
