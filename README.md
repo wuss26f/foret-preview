@@ -13,3 +13,7 @@ All required images, fonts, and the original menu PDF are included locally. Some
 Remove the `seasonal.css` stylesheet link from `index.html`, then delete `seasonal.css` and `images/seasonal/`. All decorations are CSS backgrounds in their own layout space. There is no added seasonal wording, animation, or holiday business information. The gallery lightbox and footer logo work independently.
 
 Footer logo: `images/foret-flg-footer.svg` is a vector export of page 1 of the supplied original `images/foret_flg_finals.pdf`. The complete black Forêt FLG design is preserved; header branding uses its existing asset.
+
+## Decorative motion
+
+`seasonal-motion.js` progressively enhances only the existing garland ornaments, bauble clusters and divider bulbs. Each instance receives a randomized duration and negative phase delay; bulbs fade between 62% and 100% opacity over 3–7 seconds, including their glow. Glass glints use slower 6–12 second cycles. Static SVG backgrounds remain as a fallback, and reduced-motion mode shows steady bulbs and static glints. Foliage stays in cached backgrounds; inline garlands contain only small glint overlays. Decorations ignore pointer input. Remove the script tag to disable motion; removing the seasonal stylesheet link disables enhancement entirely.
