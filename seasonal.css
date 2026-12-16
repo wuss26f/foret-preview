@@ -18,3 +18,9 @@ footer::before{margin-bottom:18px}
 
 footer .wrap::before{content:"";display:block;width:min(100%,320px);height:151px;margin:0 auto 20px;background:url("images/seasonal/ornaments.svg") center/contain no-repeat;pointer-events:none}
 @media(max-width:760px){.breather::before{height:104px;background-size:400px 104px}footer .wrap::before{width:min(100%,270px);height:128px}}
+
+/* Replace only these three section clusters; all other ornaments remain intact. */
+#menu .section-heading p::before{background-image:url('images/seasonal/sleigh.svg');height:196px}
+#gallery .section-heading p::before{background-image:url('images/seasonal/snowman.svg');width:min(100%,230px);height:222px}
+#story>div::before{background-image:url('images/seasonal/snowflake.svg');width:min(100%,210px);height:210px}
+@media(max-width:760px){#menu .section-heading p::before{height:165px}#gallery .section-heading p::before{width:min(100%,205px);height:198px}#story>div::before{width:min(100%,190px);height:190px}}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+<defs>
+<linearGradient id="red" x2=".3" y2="1"><stop stop-color="#ff7580"/><stop offset=".35" stop-color="#d4213d"/><stop offset=".75" stop-color="#a10d2e"/><stop offset="1" stop-color="#5b132a"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff2b3"/><stop offset=".3" stop-color="#e5ba54"/><stop offset=".6" stop-color="#9e651c"/><stop offset=".85" stop-color="#f6d67e"/><stop offset="1" stop-color="#83501a"/></linearGradient>
+<linearGradient id="seat" x2="0" y2="1"><stop stop-color="#6d2536"/><stop offset="1" stop-color="#31192a"/></linearGradient>
+<radialGradient id="snow"><stop stop-color="#b9d3df" stop-opacity=".3"/><stop offset="1" stop-color="#e9f4f8" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-20%" y="-30%" width="150%" height="180%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#442027" flood-opacity=".2"/></filter>
+</defs>
+<ellipse cx="179" cy="194" rx="163" ry="15" fill="url(#snow)"/>
+<g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round"><path d="M89 151l-12 33M231 149l10 35" stroke-width="8"/><path d="M50 182Q30 182 29 171Q29 158 43 159Q54 159 50 169M44 184H271Q306 184 317 164Q325 151 313 144Q302 139 296 149" stroke-width="7"/><path d="M85 153q35 22 66 0M182 153q29 22 55-3" stroke-width="3"/></g>
+<g filter="url(#shadow)">
+<path d="M62 87Q50 53 40 45Q29 37 23 44Q16 54 26 60L40 64L55 126Q63 148 92 151L237 151Q267 143 278 112L298 68Q307 47 319 50Q333 55 327 65Q321 74 310 69L297 103Q277 159 239 166H93Q55 164 44 135L25 72" fill="url(#red)" stroke="#90142d" stroke-width="1.5"/>
+<path d="M66 90Q109 73 162 81L234 87Q247 90 253 108L245 121H75Z" fill="url(#seat)"/>
+<path d="M72 79Q114 64 166 75L162 88Q111 79 76 94Z" fill="#b53d50"/>
+<path d="M37 58L54 124Q63 147 95 150H233Q262 143 278 109L298 66" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<path d="M68 105Q112 120 160 114Q212 111 258 107Q255 144 233 153H96Q73 149 68 132Z" fill="url(#red)"/>
+<path d="M75 111Q156 130 248 115" fill="none" stroke="#ffb3ae" stroke-opacity=".6" stroke-width="2"/>
+<path d="M82 136Q162 150 237 134" fill="none" stroke="#72172a" stroke-width="2"/>
+<g fill="none" stroke="url(#gold)" stroke-width="1.7"><path d="M118 126q-18-15-26-3q-4 8 5 11q8 2 7-4M119 127q15-13 22-6q4 7-4 9M185 126q18-15 26-3q4 8-5 11q-8 2-7-4M185 127q-15-13-22-6q-4 7 4 9"/><path d="M149 126l5-6 5 6-5 7Z"/></g>
+<path d="M59 119Q58 143 90 147M271 127q-13 24-34 29" stroke="#ffb3b5" stroke-width="1.5" fill="none" opacity=".5"/>
+</g>
+<g fill="#d2aa54"><path d="M285 28l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><circle cx="304" cy="26" r="1.4"/><path d="M69 31l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5Z"/></g>
+</svg>
