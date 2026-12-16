@@ -11,3 +11,5 @@ All required images, fonts, and the original menu PDF are included locally. Some
 ## Removing the Christmas layer
 
 Remove the `seasonal.css` stylesheet link and the `<p class="seasonal-greeting">` element from `index.html`, then delete `seasonal.css`. All Christmas colors, evergreen sprigs, and festive details live in that stylesheet; the gallery lightbox works independently. No holiday hours, specials, or events have been added.
+
+Footer logo: `images/foret-flg-footer.svg` is a vector export of page 1 of the supplied original `images/foret_flg_finals.pdf`. The complete black Forêt FLG design is preserved; header branding uses its existing asset.
