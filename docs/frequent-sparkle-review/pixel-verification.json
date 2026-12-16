@@ -1,0 +1,134 @@
+{
+  "desktop": {
+    "top": {
+      "everyVisibleOrnamentChanged": true,
+      "changedPixelsPerOrnament": [
+        250,
+        245,
+        188,
+        321,
+        123,
+        334,
+        231,
+        393,
+        159,
+        414
+      ]
+    },
+    "bottom": {
+      "everyVisibleOrnamentChanged": true,
+      "changedPixelsPerOrnament": [
+        152,
+        396,
+        281,
+        296,
+        136,
+        342,
+        233,
+        221,
+        148,
+        371
+      ]
+    }
+  },
+  "android": {
+    "top": {
+      "everyVisibleOrnamentChanged": true,
+      "changedPixelsPerOrnament": [
+        256,
+        94,
+        302,
+        139
+      ]
+    },
+    "bottom": {
+      "everyVisibleOrnamentChanged": true,
+      "changedPixelsPerOrnament": [
+        158,
+        126,
+        269,
+        168
+      ]
+    }
+  },
+  "reduced-top": {
+    "significantPixelChanges": 0
+  },
+  "reduced-bottom": {
+    "significantPixelChanges": 0
+  },
+  "resize": [
+    {
+      "width": 1440,
+      "selector": "header>.festive-motion-strip",
+      "ornaments": 12,
+      "matched": true
+    },
+    {
+      "width": 1440,
+      "selector": "footer>.festive-motion-strip",
+      "ornaments": 12,
+      "matched": true
+    },
+    {
+      "width": 960,
+      "selector": "header>.festive-motion-strip",
+      "ornaments": 8,
+      "matched": true
+    },
+    {
+      "width": 960,
+      "selector": "footer>.festive-motion-strip",
+      "ornaments": 8,
+      "matched": true
+    },
+    {
+      "width": 760,
+      "selector": "header>.festive-motion-strip",
+      "ornaments": 8,
+      "matched": true
+    },
+    {
+      "width": 760,
+      "selector": "footer>.festive-motion-strip",
+      "ornaments": 8,
+      "matched": true
+    },
+    {
+      "width": 412,
+      "selector": "header>.festive-motion-strip",
+      "ornaments": 4,
+      "matched": true
+    },
+    {
+      "width": 412,
+      "selector": "footer>.festive-motion-strip",
+      "ornaments": 4,
+      "matched": true
+    },
+    {
+      "width": 320,
+      "selector": "header>.festive-motion-strip",
+      "ornaments": 4,
+      "matched": true
+    },
+    {
+      "width": 320,
+      "selector": "footer>.festive-motion-strip",
+      "ornaments": 4,
+      "matched": true
+    },
+    {
+      "width": 1440,
+      "selector": "header>.festive-motion-strip",
+      "ornaments": 12,
+      "matched": true
+    },
+    {
+      "width": 1440,
+      "selector": "footer>.festive-motion-strip",
+      "ornaments": 12,
+      "matched": true
+    }
+  ]
+}
