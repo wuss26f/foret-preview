@@ -1,0 +1,186 @@
+{
+  "desktop": {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "canes": [
+      {
+        "name": "candy-cane candy-cane--hero",
+        "rect": {
+          "x": 1144.1563720703125,
+          "y": 933.4622802734375,
+          "width": 101.843505859375,
+          "height": 115.075439453125,
+          "top": 933.4622802734375,
+          "right": 1245.9998779296875,
+          "bottom": 1048.5377197265625,
+          "left": 1144.1563720703125
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 933.4622802734375
+      },
+      {
+        "name": "candy-cane candy-cane--menu",
+        "rect": {
+          "x": 1205.826171875,
+          "y": 1137.322509765625,
+          "width": 86.98828125,
+          "height": 98.29248046875,
+          "top": 1137.322509765625,
+          "right": 1292.814453125,
+          "bottom": 1235.614990234375,
+          "left": 1205.826171875
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 1137.322509765625
+      },
+      {
+        "name": "candy-cane candy-cane--gallery",
+        "rect": {
+          "x": 854.1688232421875,
+          "y": 2731.0517578125,
+          "width": 80.443603515625,
+          "height": 88.552734375,
+          "top": 2731.0517578125,
+          "right": 934.6124267578125,
+          "bottom": 2819.6044921875,
+          "left": 854.1688232421875
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 2731.0517578125
+      },
+      {
+        "name": "candy-cane candy-cane--story",
+        "rect": {
+          "x": 1199.8096923828125,
+          "y": 4067.884033203125,
+          "width": 77.724365234375,
+          "height": 90.357177734375,
+          "top": 4067.884033203125,
+          "right": 1277.5340576171875,
+          "bottom": 4158.2412109375,
+          "left": 1199.8096923828125
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 4067.884033203125
+      },
+      {
+        "name": "candy-cane candy-cane--divider",
+        "rect": {
+          "x": 1166.798583984375,
+          "y": 5290.22265625,
+          "width": 84.10595703125,
+          "height": 93.0546875,
+          "top": 5290.22265625,
+          "right": 1250.904541015625,
+          "bottom": 5383.27734375,
+          "left": 1166.798583984375
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 5290.22265625
+      },
+      {
+        "name": "candy-cane candy-cane--visit",
+        "rect": {
+          "x": 798.70849609375,
+          "y": 5395.85595703125,
+          "width": 67.8017578125,
+          "height": 79.7880859375,
+          "top": 5395.85595703125,
+          "right": 866.51025390625,
+          "bottom": 5475.64404296875,
+          "left": 798.70849609375
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 5395.85595703125
+      },
+      {
+        "name": "candy-cane candy-cane--footer",
+        "rect": {
+          "x": 403.03802490234375,
+          "y": 6165.4716796875,
+          "width": 84.5802001953125,
+          "height": 94.556640625,
+          "top": 6165.4716796875,
+          "right": 487.61822509765625,
+          "bottom": 6260.0283203125,
+          "left": 403.03802490234375
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 6165.4716796875
+      }
+    ],
+    "overlaps": []
+  },
+  "android": {
+    "width": 412,
+    "scrollWidth": 412,
+    "canes": [
+      {
+        "name": "candy-cane candy-cane--menu",
+        "rect": {
+          "x": 312.18572998046875,
+          "y": 1024.2862548828125,
+          "width": 70.0191650390625,
+          "height": 79.114990234375,
+          "top": 1024.2862548828125,
+          "right": 382.20489501953125,
+          "bottom": 1103.4012451171875,
+          "left": 312.18572998046875
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 1024.2862548828125
+      },
+      {
+        "name": "candy-cane candy-cane--gallery",
+        "rect": {
+          "x": 254.78802490234375,
+          "y": 2843.4990234375,
+          "width": 69.2677001953125,
+          "height": 76.251953125,
+          "top": 2843.4990234375,
+          "right": 324.05572509765625,
+          "bottom": 2919.7509765625,
+          "left": 254.78802490234375
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 2843.4990234375
+      },
+      {
+        "name": "candy-cane candy-cane--visit",
+        "rect": {
+          "x": 281.45306396484375,
+          "y": 5328.16650390625,
+          "width": 61.9844970703125,
+          "height": 72.9482421875,
+          "top": 5328.16650390625,
+          "right": 343.43756103515625,
+          "bottom": 5401.11474609375,
+          "left": 281.45306396484375
+        },
+        "pointer": "none",
+        "animation": "none",
+        "hidden": "true",
+        "documentTop": 5328.16650390625
+      }
+    ],
+    "overlaps": []
+  }
+}
