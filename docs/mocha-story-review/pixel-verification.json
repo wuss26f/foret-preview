@@ -1,0 +1,44 @@
+{
+  "desktop": {
+    "steamChangedPixelsOverTime": [
+      347,
+      499,
+      491,
+      555,
+      702,
+      789,
+      773,
+      557,
+      412,
+      478,
+      426,
+      351,
+      380,
+      533,
+      753,
+      713
+    ],
+    "reducedMotionChangedPixels": 0
+  },
+  "android": {
+    "steamChangedPixelsOverTime": [
+      410,
+      569,
+      539,
+      486,
+      537,
+      629,
+      690,
+      611,
+      410,
+      403,
+      490,
+      430,
+      383,
+      419,
+      446,
+      622
+    ],
+    "reducedMotionChangedPixels": 0
+  }
+}
