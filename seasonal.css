@@ -1,12 +1,12 @@
 /* Decorations only. Remove this stylesheet link to restore the everyday presentation. */
 :root{--festive-cranberry:#8c3040;--festive-gold:#936416}
 /* All decorations occupy their own space in normal flow; none overlay content. */
-header::before,footer::before{content:"";display:block;height:54px;background:url('images/seasonal/garland.svg') center top/240px 54px repeat-x;pointer-events:none}
-header::after,.breather::before{content:"";display:block;height:30px;background:url('images/seasonal/lights.svg') center top/240px 30px repeat-x;pointer-events:none}
+header::before,footer::before{content:"";display:block;height:142px;background:url('images/seasonal/garland.svg') center top/480px 142px repeat-x;pointer-events:none}
+header::after,.breather::before{content:"";display:block;height:124px;background:url('images/seasonal/lights.svg') center top/480px 124px repeat-x;pointer-events:none}
 header{border-bottom-color:#e4d5b6}
 footer{border-top-color:#e4d5b6;padding-top:12px}
 footer::before{margin-bottom:18px}
-.section-heading p::before,.story>div::before,.visit>div:first-child::before{content:"";display:block;width:150px;height:48px;margin-bottom:16px;background:url('images/seasonal/ornaments.svg') center/contain no-repeat;pointer-events:none}
+.section-heading p::before,.story>div::before,.visit>div:first-child::before{content:"";display:block;width:min(100%,320px);height:151px;margin-bottom:16px;background:url('images/seasonal/ornaments.svg') center/contain no-repeat;pointer-events:none}
 .menu-hint{color:var(--festive-cranberry)}
 .hero .button.light,.visit .button.light{color:var(--festive-cranberry);border-color:var(--festive-cranberry)}
 .hero .button.light:hover,.visit .button.light:hover{background:#fff9f5}
@@ -14,4 +14,7 @@ footer::before{margin-bottom:18px}
 .breather{border-color:#e4d5b6;padding-top:14px}
 .breather::before{max-width:720px;margin:0 auto 24px}
 .breather .spark{color:var(--festive-cranberry);animation:none}
-@media(max-width:760px){header::before,footer::before{height:45px;background-size:200px 45px}.section-heading p::before,.story>div::before,.visit>div:first-child::before{width:125px;height:40px;margin-bottom:14px}}
+@media(max-width:760px){header::before,footer::before{height:118px;background-size:400px 118px}.section-heading p::before,.story>div::before,.visit>div:first-child::before{width:min(100%,270px);height:128px;margin-bottom:14px}}
+
+footer .wrap::before{content:"";display:block;width:min(100%,320px);height:151px;margin:0 auto 20px;background:url("images/seasonal/ornaments.svg") center/contain no-repeat;pointer-events:none}
+@media(max-width:760px){header::after,.breather::before{height:104px;background-size:400px 104px}footer .wrap::before{width:min(100%,270px);height:128px}}
