@@ -1,0 +1,55 @@
+{
+  "normalMotionPreference": "no-preference",
+  "sampleIntervalMs": 500,
+  "significantDifferenceThreshold": 10,
+  "results": {
+    "desktop": {
+      "lightsChangedPixels": [
+        6550,
+        14879,
+        15422,
+        13566,
+        8849,
+        7660,
+        8922,
+        7763
+      ],
+      "reducedlightsSignificantChanges": 0,
+      "glintsChangedPixels": [
+        261,
+        624,
+        808,
+        946,
+        842,
+        635,
+        720,
+        810
+      ],
+      "reducedglintsSignificantChanges": 0
+    },
+    "android": {
+      "lightsChangedPixels": [
+        2217,
+        6469,
+        8741,
+        8337,
+        5030,
+        426,
+        948,
+        1914
+      ],
+      "reducedlightsSignificantChanges": 0,
+      "glintsChangedPixels": [
+        21,
+        44,
+        69,
+        152,
+        111,
+        135,
+        54,
+        110
+      ],
+      "reducedglintsSignificantChanges": 0
+    }
+  }
+}
