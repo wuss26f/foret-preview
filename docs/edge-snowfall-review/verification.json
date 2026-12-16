@@ -1,0 +1,128 @@
+{
+  "desktop": {
+    "initial": [
+      {
+        "size": 15.27,
+        "duration": 19.71,
+        "delay": -2.15,
+        "y": 107.94279479980469
+      },
+      {
+        "size": 14.52,
+        "duration": 15.59,
+        "delay": -4.45,
+        "y": 306.3728332519531
+      },
+      {
+        "size": 19.3,
+        "duration": 16.41,
+        "delay": -6.32,
+        "y": 412.13604736328125
+      },
+      {
+        "size": 12.68,
+        "duration": 17.77,
+        "delay": -9.65,
+        "y": 579.9185180664062
+      },
+      {
+        "size": 23.52,
+        "duration": 18.22,
+        "delay": -13.73,
+        "y": 806.4518432617188
+      },
+      {
+        "size": 22.54,
+        "duration": 14.44,
+        "delay": -13.42,
+        "y": 1004.8443603515625
+      },
+      {
+        "size": 12.62,
+        "duration": 20.36,
+        "delay": -0.62,
+        "y": 22.06053352355957
+      },
+      {
+        "size": 20.95,
+        "duration": 15.87,
+        "delay": -3.32,
+        "y": 223.36184692382812
+      },
+      {
+        "size": 20.61,
+        "duration": 19.82,
+        "delay": -7.96,
+        "y": 423.7110290527344
+      },
+      {
+        "size": 18.13,
+        "duration": 20.03,
+        "delay": -12.14,
+        "y": 644.2312622070312
+      },
+      {
+        "size": 11.26,
+        "duration": 14.69,
+        "delay": -10.49,
+        "y": 771.6509399414062
+      },
+      {
+        "size": 15.28,
+        "duration": 20.78,
+        "delay": -18.66,
+        "y": 958.4000244140625
+      }
+    ],
+    "verticalChange": 335.14695739746094,
+    "hiddenTabPause": true,
+    "reducedMotionDisabled": true,
+    "clickThrough": true,
+    "resizeCountsAndOverflowPassed": true
+  },
+  "android": {
+    "initial": [
+      {
+        "size": 17.85,
+        "duration": 17.68,
+        "delay": -2.37,
+        "y": 111.77680206298828
+      },
+      {
+        "size": 12.58,
+        "duration": 23.36,
+        "delay": -14.24,
+        "y": 541.846923828125
+      },
+      {
+        "size": 12.28,
+        "duration": 18.16,
+        "delay": -16.79,
+        "y": 837.4996337890625
+      },
+      {
+        "size": 15.24,
+        "duration": 21.61,
+        "delay": -1.39,
+        "y": 42.498558044433594
+      },
+      {
+        "size": 17.22,
+        "duration": 23.54,
+        "delay": -9.31,
+        "y": 344.930908203125
+      },
+      {
+        "size": 17.71,
+        "duration": 22.94,
+        "delay": -18.81,
+        "y": 735.57861328125
+      }
+    ],
+    "verticalChange": 296.27355194091797,
+    "hiddenTabPause": true,
+    "reducedMotionDisabled": true,
+    "clickThrough": true,
+    "resizeCountsAndOverflowPassed": true
+  }
+}

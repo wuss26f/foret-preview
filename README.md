@@ -21,3 +21,7 @@ Footer logo: `images/foret-flg-footer.svg` is a vector export of page 1 of the s
 The five-bauble cluster above the footer tagline has been removed along with its reserved space; the footer garland remains. Seasonal asset URLs are versioned to refresh cached files when the artwork and motion implementation change together. Rendered frame comparisons and 18-second videos for normal motion, plus static reduced-motion controls, are in `docs/motion-correction-review/`. The previous live version did animate in normal-motion tests; its tiny glints and transparency-only bulb fades were visually weak. Reduced motion was disabled in those tests, so no user-device preference is inferred.
 
 Garland overlays use the same centered tile origin as the background, including even tile counts. Resize measurements include automatic margins so coverage remains aligned across widths. Full-width rendered frame tests, per-ornament pixel comparisons, reduced-motion controls and garland close-up videos are in `docs/frequent-sparkle-review/`.
+
+## Edge snowfall
+
+`snowfall.css` and `snowfall.js` reuse the transparent original `images/seasonal/snowflake.svg` in fixed, clipped side rails. There are 12 flakes on desktop and 6 on mobile, with randomized 12–25 second falls and negative staggered starts. Only transforms animate. The layer is inert and ignores pointer events, pauses on document visibility changes, and removes flakes when reduced motion is requested. Remove the snowfall stylesheet/script tags to disable it.
