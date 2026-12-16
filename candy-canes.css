@@ -1,0 +1,13 @@
+/* Static, deterministic placements: no scripts or scroll-driven motion. */
+.candy-cane{position:absolute;display:block;width:calc(var(--cane-size) * .77778);height:var(--cane-size);background:transparent url('images/seasonal/candy-cane.svg') center/contain no-repeat;transform:rotate(var(--cane-angle));transform-origin:center;pointer-events:none;user-select:none;z-index:1}
+.hero .intro,#menu,#gallery,#story,.breather,#visit,footer .wrap{position:relative}
+.candy-cane--hero{--cane-size:96px;--cane-angle:19deg;right:8%;top:38px}
+#menu{padding-top:110px}.candy-cane--menu{--cane-size:82px;--cane-angle:-19deg;right:4%;top:11px}
+#gallery{padding-top:106px}.candy-cane--gallery{--cane-size:72px;--cane-angle:24deg;left:62%;top:12px}
+#story{padding-top:104px}.candy-cane--story{--cane-size:78px;--cane-angle:14deg;right:5%;top:11px}
+.breather{padding-bottom:112px}.candy-cane--divider{--cane-size:76px;--cane-angle:-23deg;right:14%;bottom:12px}
+#visit{padding-top:102px}.candy-cane--visit{--cane-size:70px;--cane-angle:-12deg;left:57%;top:13px}
+.candy-cane--footer{--cane-size:78px;--cane-angle:21deg;left:25%;top:15px}
+@media(max-width:1100px){.candy-cane--hero{display:none}}
+@media(max-width:900px){.candy-cane--footer{display:none}}
+@media(max-width:760px){.candy-cane--story,.candy-cane--divider{display:none}#story{padding-top:52px}.breather{padding-bottom:40px}#menu,#gallery,#visit{padding-top:96px}.candy-cane--menu{--cane-size:66px;right:5%;top:14px}.candy-cane--gallery{--cane-size:62px;left:66%;top:16px}.candy-cane--visit{--cane-size:64px;left:72%;top:16px}}

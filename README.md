@@ -29,3 +29,7 @@ Garland overlays use the same centered tile origin as the background, including 
 The stationary story illustration now uses `images/seasonal/mocha.svg`, with three staggered steam wisps, inline-enhanced by `seasonal-motion.js`. Steam remains inside its reserved SVG canvas and becomes static under reduced motion. The original `snowflake.svg` is unchanged and remains the source for edge snowfall.
 
 Snowflake size ranges remain unchanged (10–28px desktop, 10–18px mobile). Drift directions, distances, phase and 8–18 second drift speeds vary independently; falling durations remain 12–25 seconds. The central 28% desktop / 64% mobile remains clear.
+
+## Static candy canes
+
+`candy-canes.css` places seven glossy SVG candy canes in reserved section padding and open corners on wide desktop screens, and three on mobile. Positions, sizes and angles are deterministic; canes do not animate or participate in snowfall. Every element is decorative, aria-hidden and pointer-transparent. Remove the stylesheet link and `.candy-cane` spans to remove this layer.
