@@ -24,3 +24,8 @@ footer .wrap::before{content:"";display:block;width:min(100%,320px);height:151px
 #gallery .section-heading p::before{background-image:url('images/seasonal/snowman.svg');width:min(100%,230px);height:222px}
 #story>div::before{background-image:url('images/seasonal/snowflake.svg');width:min(100%,210px);height:210px}
 @media(max-width:760px){#menu .section-heading p::before{height:165px}#gallery .section-heading p::before{width:min(100%,205px);height:198px}#story>div::before{width:min(100%,190px);height:190px}}
+
+/* Inline instances give every bulb and bauble its own independent animation timing. */
+.festive-motion-ready::before{display:none!important}
+.festive-motion-strip{position:relative;overflow:hidden;pointer-events:none;user-select:none}
+.festive-motion-strip svg{pointer-events:none}
