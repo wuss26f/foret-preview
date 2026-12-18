@@ -21,7 +21,7 @@
     const source = button.querySelector('img');
     if (!source) return;
     opener = button;
-    image.src = source.currentSrc || source.src;
+    image.src = source.dataset.full || source.currentSrc || source.src;
     image.alt = source.alt;
     // Gallery captions are optional: the current markup contains only images.
     caption.textContent = button.querySelector('span')?.textContent.replace('↗', '').trim() || source.alt;

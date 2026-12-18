@@ -1,9 +1,13 @@
 (() => {
   'use strict';
   if (!document.querySelector('link[href^="seasonal.css"]')) return;
+  // Pause decorative animation while nobody can see the tab.
+  const pause = () => document.documentElement.classList.toggle('decorations-paused', document.hidden);
+  document.addEventListener('visibilitychange', pause);
+  pause();
   const sources = new Map();
   const load = name => {
-    if (!sources.has(name)) sources.set(name, fetch(`images/seasonal/${name}.svg?v=3`)
+    if (!sources.has(name)) sources.set(name, fetch(`images/seasonal/${name === 'garland' ? 'garland-glints' : name}.svg?v=3`)
       .then(response => {
         if (!response.ok) throw new Error('Decoration unavailable');
         return response.text();

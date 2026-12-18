@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Run on the Nginx server. Does not discard local changes or delete server files.
+set -euo pipefail
+cd /home/wuss26f/foret-preview
+git fetch origin
+git switch main
+git pull --ff-only origin main
+sudo install -d /var/www/foretflagstaff/images /var/www/foretflagstaff/fonts
+sudo rsync -a --chmod=D755,F644 -- index.html ./*.css ./*.js menu-data.json foret-menu.pdf /var/www/foretflagstaff/
+sudo rsync -a --chmod=D755,F644 -- images/ /var/www/foretflagstaff/images/
+sudo rsync -a --chmod=D755,F644 -- fonts/ /var/www/foretflagstaff/fonts/
+# Static files require no Nginx configuration reload.
+test -f /var/www/foretflagstaff/images/foret-owner-header-1227.webp
+test -f /var/www/foretflagstaff/images/seasonal/garland-glints.svg
+printf 'Deployed commit: '
+git rev-parse HEAD

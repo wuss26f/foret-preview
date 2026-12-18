@@ -1,0 +1,667 @@
+[
+  {
+    "name": "desktop",
+    "run": 1,
+    "lcp": 10120,
+    "cls": 0,
+    "initialBytes": 4874463,
+    "fullImageBytes": 8693371,
+    "assets": [
+      {
+        "url": "seasonal.css?v=5",
+        "bytes": 3504,
+        "duration": 89.59999999999127
+      },
+      {
+        "url": "snowfall.css?v=2",
+        "bytes": 1867,
+        "duration": 95.80000000000291
+      },
+      {
+        "url": "candy-canes.css?v=2",
+        "bytes": 953,
+        "duration": 90.39999999999418
+      },
+      {
+        "url": "foret-transparent-logo.png",
+        "bytes": 1394210,
+        "duration": 6754.199999999997
+      },
+      {
+        "url": "foret-owner-header.png",
+        "bytes": 2927362,
+        "duration": 9837.600000000006
+      },
+      {
+        "url": "foret-flg-footer.svg",
+        "bytes": 20842,
+        "duration": 335.6999999999971
+      },
+      {
+        "url": "menu-inline.js",
+        "bytes": 7421,
+        "duration": 136.8000000000029
+      },
+      {
+        "url": "gallery.js",
+        "bytes": 2138,
+        "duration": 197.6999999999971
+      },
+      {
+        "url": "menu.js",
+        "bytes": 3710,
+        "duration": 207.10000000000582
+      },
+      {
+        "url": "seasonal-motion.js?v=4",
+        "bytes": 6644,
+        "duration": 359.8999999999942
+      },
+      {
+        "url": "snowfall.js?v=2",
+        "bytes": 3518,
+        "duration": 337.8000000000029
+      },
+      {
+        "url": "candy-canes.js?v=2",
+        "bytes": 3554,
+        "duration": 473.1000000000058
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1823.800000000003
+      },
+      {
+        "url": "snowman.svg",
+        "bytes": 3899,
+        "duration": 381.8999999999942
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 1354.6000000000058
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 1371.8999999999942
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 1554.199999999997
+      },
+      {
+        "url": "allura.ttf",
+        "bytes": 109552,
+        "duration": 1195.199999999997
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1582.5
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 241.3000000000029
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 462.3000000000029
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 638.1000000000058
+      },
+      {
+        "url": "snowflake.svg",
+        "bytes": 5084,
+        "duration": 776.9000000000087
+      },
+      {
+        "url": "candy-cane.svg",
+        "bytes": 2622,
+        "duration": 824
+      },
+      {
+        "url": "favicon.ico",
+        "bytes": 300,
+        "duration": 89.40000000000873
+      },
+      {
+        "url": "guest-latte-clear.webp",
+        "bytes": 403052,
+        "duration": 15
+      },
+      {
+        "url": "guest-avocado-clear.webp",
+        "bytes": 484298,
+        "duration": 19
+      },
+      {
+        "url": "two-coffees.jpg",
+        "bytes": 200056,
+        "duration": 20.10000000000582
+      },
+      {
+        "url": "guest-brioche-clear.webp",
+        "bytes": 389354,
+        "duration": 22.89999999999418
+      },
+      {
+        "url": "guest-matcha-clear.webp",
+        "bytes": 362126,
+        "duration": 53.59999999999127
+      },
+      {
+        "url": "guest-toast-clear.webp",
+        "bytes": 396170,
+        "duration": 81
+      },
+      {
+        "url": "foret-story-counter-original.png",
+        "bytes": 1584881,
+        "duration": 82.69999999999709
+      }
+    ]
+  },
+  {
+    "name": "desktop",
+    "run": 2,
+    "lcp": 10056,
+    "cls": 0,
+    "initialBytes": 4874294,
+    "fullImageBytes": 8693202,
+    "assets": [
+      {
+        "url": "seasonal.css?v=5",
+        "bytes": 3504,
+        "duration": 127.90000000000873
+      },
+      {
+        "url": "snowfall.css?v=2",
+        "bytes": 1867,
+        "duration": 117.60000000000582
+      },
+      {
+        "url": "candy-canes.css?v=2",
+        "bytes": 953,
+        "duration": 102.60000000000582
+      },
+      {
+        "url": "foret-transparent-logo.png",
+        "bytes": 1394210,
+        "duration": 6767.399999999994
+      },
+      {
+        "url": "foret-owner-header.png",
+        "bytes": 2927362,
+        "duration": 9863.199999999997
+      },
+      {
+        "url": "foret-flg-footer.svg",
+        "bytes": 20842,
+        "duration": 240.40000000000873
+      },
+      {
+        "url": "menu-inline.js",
+        "bytes": 7421,
+        "duration": 219.6999999999971
+      },
+      {
+        "url": "menu.js",
+        "bytes": 3710,
+        "duration": 201.70000000001164
+      },
+      {
+        "url": "gallery.js",
+        "bytes": 2138,
+        "duration": 204.89999999999418
+      },
+      {
+        "url": "seasonal-motion.js?v=4",
+        "bytes": 6644,
+        "duration": 381.6999999999971
+      },
+      {
+        "url": "snowfall.js?v=2",
+        "bytes": 3518,
+        "duration": 371.79999999998836
+      },
+      {
+        "url": "candy-canes.js?v=2",
+        "bytes": 3554,
+        "duration": 503.59999999999127
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1727.1000000000058
+      },
+      {
+        "url": "snowman.svg",
+        "bytes": 3899,
+        "duration": 422.1000000000058
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 1402.199999999997
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 1483.6000000000058
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 1606.199999999997
+      },
+      {
+        "url": "allura.ttf",
+        "bytes": 109552,
+        "duration": 1326.3999999999942
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1624.3999999999942
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 294.79999999998836
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 516.1999999999971
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 684.1999999999971
+      },
+      {
+        "url": "snowflake.svg",
+        "bytes": 5084,
+        "duration": 831.8999999999942
+      },
+      {
+        "url": "candy-cane.svg",
+        "bytes": 2622,
+        "duration": 813.5999999999913
+      },
+      {
+        "url": "guest-latte-clear.webp",
+        "bytes": 403052,
+        "duration": 20.19999999999709
+      },
+      {
+        "url": "guest-avocado-clear.webp",
+        "bytes": 484298,
+        "duration": 43.59999999999127
+      },
+      {
+        "url": "two-coffees.jpg",
+        "bytes": 200056,
+        "duration": 51.5
+      },
+      {
+        "url": "guest-brioche-clear.webp",
+        "bytes": 389354,
+        "duration": 66.69999999999709
+      },
+      {
+        "url": "guest-matcha-clear.webp",
+        "bytes": 362126,
+        "duration": 68.80000000000291
+      },
+      {
+        "url": "guest-toast-clear.webp",
+        "bytes": 396170,
+        "duration": 76.19999999999709
+      },
+      {
+        "url": "foret-story-counter-original.png",
+        "bytes": 1584881,
+        "duration": 91
+      }
+    ]
+  },
+  {
+    "name": "android",
+    "run": 1,
+    "lcp": 10172,
+    "cls": 0,
+    "initialBytes": 4874294,
+    "fullImageBytes": 8693202,
+    "assets": [
+      {
+        "url": "seasonal.css?v=5",
+        "bytes": 3504,
+        "duration": 124.39999999999418
+      },
+      {
+        "url": "snowfall.css?v=2",
+        "bytes": 1867,
+        "duration": 115.60000000000582
+      },
+      {
+        "url": "candy-canes.css?v=2",
+        "bytes": 953,
+        "duration": 103.29999999998836
+      },
+      {
+        "url": "foret-transparent-logo.png",
+        "bytes": 1394210,
+        "duration": 6756.699999999997
+      },
+      {
+        "url": "foret-owner-header.png",
+        "bytes": 2927362,
+        "duration": 9906.699999999997
+      },
+      {
+        "url": "foret-flg-footer.svg",
+        "bytes": 20842,
+        "duration": 250.40000000000873
+      },
+      {
+        "url": "menu-inline.js",
+        "bytes": 7421,
+        "duration": 241.89999999999418
+      },
+      {
+        "url": "menu.js",
+        "bytes": 3710,
+        "duration": 229.89999999999418
+      },
+      {
+        "url": "gallery.js",
+        "bytes": 2138,
+        "duration": 224
+      },
+      {
+        "url": "snowfall.js?v=2",
+        "bytes": 3518,
+        "duration": 382.1000000000058
+      },
+      {
+        "url": "seasonal-motion.js?v=4",
+        "bytes": 6644,
+        "duration": 405.8000000000029
+      },
+      {
+        "url": "candy-canes.js?v=2",
+        "bytes": 3554,
+        "duration": 511.3999999999942
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1737.9000000000087
+      },
+      {
+        "url": "snowman.svg",
+        "bytes": 3899,
+        "duration": 423
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 1400.8999999999942
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 1500.699999999997
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 1604.8999999999942
+      },
+      {
+        "url": "allura.ttf",
+        "bytes": 109552,
+        "duration": 1331.2999999999884
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1619.199999999997
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 293.8000000000029
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 514.7000000000116
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 682.1999999999971
+      },
+      {
+        "url": "snowflake.svg",
+        "bytes": 5084,
+        "duration": 823.5
+      },
+      {
+        "url": "candy-cane.svg",
+        "bytes": 2622,
+        "duration": 824.9000000000087
+      },
+      {
+        "url": "guest-latte-clear.webp",
+        "bytes": 403052,
+        "duration": 22.20000000001164
+      },
+      {
+        "url": "guest-avocado-clear.webp",
+        "bytes": 484298,
+        "duration": 32
+      },
+      {
+        "url": "guest-brioche-clear.webp",
+        "bytes": 389354,
+        "duration": 32.79999999998836
+      },
+      {
+        "url": "two-coffees.jpg",
+        "bytes": 200056,
+        "duration": 27.29999999998836
+      },
+      {
+        "url": "guest-matcha-clear.webp",
+        "bytes": 362126,
+        "duration": 32.39999999999418
+      },
+      {
+        "url": "guest-toast-clear.webp",
+        "bytes": 396170,
+        "duration": 33.70000000001164
+      },
+      {
+        "url": "foret-story-counter-original.png",
+        "bytes": 1584881,
+        "duration": 43.30000000001746
+      }
+    ]
+  },
+  {
+    "name": "android",
+    "run": 2,
+    "lcp": 10064,
+    "cls": 0,
+    "initialBytes": 4874294,
+    "fullImageBytes": 8693202,
+    "assets": [
+      {
+        "url": "seasonal.css?v=5",
+        "bytes": 3504,
+        "duration": 118.29999999998836
+      },
+      {
+        "url": "snowfall.css?v=2",
+        "bytes": 1867,
+        "duration": 105.29999999998836
+      },
+      {
+        "url": "candy-canes.css?v=2",
+        "bytes": 953,
+        "duration": 90.60000000000582
+      },
+      {
+        "url": "foret-transparent-logo.png",
+        "bytes": 1394210,
+        "duration": 6746.799999999988
+      },
+      {
+        "url": "foret-owner-header.png",
+        "bytes": 2927362,
+        "duration": 9816
+      },
+      {
+        "url": "foret-flg-footer.svg",
+        "bytes": 20842,
+        "duration": 253.70000000001164
+      },
+      {
+        "url": "menu-inline.js",
+        "bytes": 7421,
+        "duration": 245.29999999998836
+      },
+      {
+        "url": "menu.js",
+        "bytes": 3710,
+        "duration": 233.89999999999418
+      },
+      {
+        "url": "gallery.js",
+        "bytes": 2138,
+        "duration": 232.79999999998836
+      },
+      {
+        "url": "seasonal-motion.js?v=4",
+        "bytes": 6644,
+        "duration": 409.3999999999942
+      },
+      {
+        "url": "snowfall.js?v=2",
+        "bytes": 3518,
+        "duration": 384.5
+      },
+      {
+        "url": "candy-canes.js?v=2",
+        "bytes": 3554,
+        "duration": 511.6000000000058
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1730
+      },
+      {
+        "url": "snowman.svg",
+        "bytes": 3899,
+        "duration": 414.70000000001164
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 1393
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 1479
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 1593.6999999999825
+      },
+      {
+        "url": "allura.ttf",
+        "bytes": 109552,
+        "duration": 1323.7000000000116
+      },
+      {
+        "url": "garland.svg?v=3",
+        "bytes": 150550,
+        "duration": 1619.5
+      },
+      {
+        "url": "lights.svg?v=3",
+        "bytes": 7222,
+        "duration": 296.6000000000058
+      },
+      {
+        "url": "ornaments.svg?v=3",
+        "bytes": 11394,
+        "duration": 517.8000000000175
+      },
+      {
+        "url": "mocha.svg?v=3",
+        "bytes": 6247,
+        "duration": 685.5
+      },
+      {
+        "url": "snowflake.svg",
+        "bytes": 5084,
+        "duration": 835.3999999999942
+      },
+      {
+        "url": "candy-cane.svg",
+        "bytes": 2622,
+        "duration": 812.2999999999884
+      },
+      {
+        "url": "guest-latte-clear.webp",
+        "bytes": 403052,
+        "duration": 26.60000000000582
+      },
+      {
+        "url": "guest-avocado-clear.webp",
+        "bytes": 484298,
+        "duration": 38.79999999998836
+      },
+      {
+        "url": "two-coffees.jpg",
+        "bytes": 200056,
+        "duration": 22.79999999998836
+      },
+      {
+        "url": "guest-brioche-clear.webp",
+        "bytes": 389354,
+        "duration": 27.400000000023283
+      },
+      {
+        "url": "guest-matcha-clear.webp",
+        "bytes": 362126,
+        "duration": 26.39999999999418
+      },
+      {
+        "url": "guest-toast-clear.webp",
+        "bytes": 396170,
+        "duration": 30.10000000000582
+      },
+      {
+        "url": "foret-story-counter-original.png",
+        "bytes": 1584881,
+        "duration": 71.29999999998836
+      }
+    ]
+  }
+]

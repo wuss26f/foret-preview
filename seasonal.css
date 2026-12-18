@@ -37,3 +37,5 @@ footer::before{margin-bottom:18px}
 @keyframes ornament-shimmer{0%,100%{opacity:0;transform:scale(.72)}18%{opacity:.2}38%{opacity:1;transform:scale(1)}60%{opacity:.5}85%{opacity:0;transform:scale(.8)}}
 .festive-motion-strip .festive-animate .glass-glint{animation:ornament-shimmer var(--sparkle-duration,2s) cubic-bezier(.4,0,.3,1) var(--sparkle-delay,0s) infinite}
 @media(prefers-reduced-motion:reduce){.festive-motion-strip .festive-animate .glass-glint{animation:none;opacity:.65;transform:none}}
+
+.decorations-paused .festive-motion-strip *{animation-play-state:paused!important}
