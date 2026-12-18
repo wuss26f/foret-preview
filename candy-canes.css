@@ -1,5 +1,0 @@
-/* Stationary page-edge decorations. Remove this file and candy-canes.js to disable. */
-body{position:relative}
-.candy-cane-edges{position:absolute;inset:0 0 auto;overflow:hidden;pointer-events:none;user-select:none;z-index:4;contain:layout paint}
-.candy-cane{position:absolute;display:block;width:calc(var(--cane-size) * .77778);height:var(--cane-size);background:transparent url('images/seasonal/candy-cane.svg') center/contain no-repeat;transform:rotate(var(--cane-angle)) scaleX(var(--cane-facing));transform-origin:center;pointer-events:none}
-@media(max-width:760px){.wrap,.hero .intro{width:calc(100% - 64px)}.hero-photo{width:calc(100% - 64px)}}

@@ -11,6 +11,6 @@ sudo rsync -a --chmod=D755,F644 -- images/ /var/www/foretflagstaff/images/
 sudo rsync -a --chmod=D755,F644 -- fonts/ /var/www/foretflagstaff/fonts/
 # Static files require no Nginx configuration reload.
 test -f /var/www/foretflagstaff/images/foret-owner-header-1227.webp
-test -f /var/www/foretflagstaff/images/seasonal/garland-glints.svg
+test -f /var/www/foretflagstaff/images/foret-gallery-burrito-full.jpeg
 printf 'Deployed commit: '
 git rev-parse HEAD
