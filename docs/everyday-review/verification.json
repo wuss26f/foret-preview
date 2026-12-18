@@ -1,0 +1,16 @@
+{
+  "desktop": {
+    "heroToMenuGap": 64,
+    "menuPages": 10,
+    "errors": [],
+    "bad": [],
+    "seasonalRequests": 0
+  },
+  "android": {
+    "heroToMenuGap": 47.9945068359375,
+    "menuPages": 10,
+    "errors": [],
+    "bad": [],
+    "seasonalRequests": 0
+  }
+}
