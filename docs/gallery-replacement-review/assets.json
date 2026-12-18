@@ -1,0 +1,62 @@
+[
+  {
+    "tile": 3,
+    "source": "foret - full resolution-2.jpeg",
+    "full": "images/foret-gallery-burrito-full.jpeg",
+    "dimensions": [
+      4480,
+      5600
+    ],
+    "sha256": "e4764c50c1b322f28db0a7cf787f63641c2c5ff9677a649221f849a7efa56416",
+    "thumbnailCrop": [
+      0,
+      250,
+      4480,
+      4730
+    ],
+    "thumbnailBytes": {
+      "400": 34342,
+      "800": 94212
+    }
+  },
+  {
+    "tile": 4,
+    "source": "foret - full resolution-4.jpeg",
+    "full": "images/foret-gallery-salads-full.jpeg",
+    "dimensions": [
+      6720,
+      4480
+    ],
+    "sha256": "9466a5043e29860461586868ca26ae62c956d590a6cbc5b100c204d421742866",
+    "thumbnailCrop": [
+      1440,
+      0,
+      5920,
+      4480
+    ],
+    "thumbnailBytes": {
+      "400": 62490,
+      "800": 188058
+    }
+  },
+  {
+    "tile": 6,
+    "source": "foret - full resolution-5.jpeg",
+    "full": "images/foret-gallery-three-drinks-full.jpeg",
+    "dimensions": [
+      4480,
+      6720
+    ],
+    "sha256": "00a8e407ea72771589084098fbefc7aeb83a0605c0e9e339e05d1bbaf183d8d5",
+    "thumbnailCrop": [
+      800,
+      1000,
+      4000,
+      4200
+    ],
+    "thumbnailBytes": {
+      "400": 26578,
+      "800": 86882
+    }
+  }
+]
