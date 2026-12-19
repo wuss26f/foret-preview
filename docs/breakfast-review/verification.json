@@ -1,0 +1,26 @@
+{
+  "desktop": {
+    "items": 14,
+    "pages": 8,
+    "font": "18px",
+    "dimensions": {
+      "height": 1664,
+      "scrollHeight": 1664
+    },
+    "errors": [],
+    "bad": [],
+    "verticalScrolling": true
+  },
+  "android": {
+    "items": 14,
+    "pages": 8,
+    "font": "17px",
+    "dimensions": {
+      "height": 2105,
+      "scrollHeight": 2105
+    },
+    "errors": [],
+    "bad": [],
+    "verticalScrolling": true
+  }
+}

@@ -26,13 +26,7 @@
         "price": "19",
         "desc": "Sausage patty, roasted Campari tomato, cheddar, fried egg, remoulade, brioche bun. Gem salad.",
         "diet": "GFA"
-      }
-    ]
-  },
-  {
-    "title": "A little more breakfast",
-    "subtitle": "Served all day · Sweet or savory?",
-    "items": [
+      },
       {
         "name": "Sausage & potatoes*",
         "price": "23",
@@ -62,13 +56,7 @@
         "price": "31",
         "desc": "Hot smoked honey glazed salmon, marinated heirloom cherry tomatoes, shaved fennel, chimichurri, remoulade & toast points.",
         "diet": "GFA"
-      }
-    ]
-  },
-  {
-    "title": "Little bites & weekends",
-    "subtitle": "À la carte · Make it your morning",
-    "items": [
+      },
       {
         "name": "Grilled cheese",
         "price": "8",
