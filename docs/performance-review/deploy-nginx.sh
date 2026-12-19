@@ -17,6 +17,7 @@ for page in index.html about/index.html gallery/index.html hours-location/index.
 done
 test -f "$site_source/images/instagram-color.svg"
 grep -q 'class="wrap home-gallery"' "$site_source/index.html"
+grep -q 'id="hours-location"' "$site_source/index.html"
 
 sudo install -d -m 0755 "$site_target"
 # Explicit runtime allowlist: no repository metadata, review files, or build tools.

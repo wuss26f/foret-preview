@@ -9,9 +9,9 @@ A multi-page café website using the existing Forêt palette, approved original 
 - `/menu/breakfast/`, `/menu/lunch/`, `/menu/sides/`, `/menu/cocktails/`, `/menu/coffee/`, `/menu/matcha-tea/`, `/menu/juice-extras/`
 - `/about/`
 - Homepage `/#gallery` — six-photo grid; `/gallery/` is a static redirect fallback
-- `/hours-location/`
+- Homepage `/#hours-location` — hours, contact details and lazy Google Maps embed; `/hours-location/` is a static fallback
 
-All URLs are real directories containing `index.html`; normal static Nginx `index index.html` and GitHub Pages work without rewrite rules. Links and assets are relative and also work under a repository subpath. Instagram is external. Old homepage `#menu`, `#story` and `#visit` bookmarks redirect to the corresponding pages through a small compatibility script. `#gallery` now targets the homepage photos directly.
+All URLs are real directories containing `index.html`; normal static Nginx `index index.html` and GitHub Pages work without rewrite rules. Links and assets are relative and also work under a repository subpath. Instagram is external. Old homepage `#menu` and `#story` bookmarks redirect to their pages; `#visit`/`#hours` target the homepage contact section. `#gallery` remains a native homepage photo anchor.
 
 ## Editing and serving
 
@@ -28,3 +28,7 @@ The production document root is `/var/www/foretflagstaff` on Nginx. GitHub Pages
 ## Homepage photo grid
 
 All six approved photos now appear below the unchanged Home introduction and above the footer, with lazy responsive thumbnails and keyboard-enabled full-image lightboxes. Gallery is removed from all shared navigation. The old `/gallery/` document redirects to `../#gallery`; Home no longer redirects its own `#gallery` bookmark. Production cp deployment and the exact optional Nginx 301 rules are in `docs/home-gallery-review/DEPLOY-CP.md`. No deployment has been performed.
+
+## Homepage Hours & Location
+
+Hours, address, clickable telephone, directions and a lazy Google Maps iframe sit below the photo grid. Every shared Hours & Location link targets the homepage section. Header links are 16–17px, mobile links 17px, and full-color Instagram icons 24px. Updated screenshots and complete cp/Nginx instructions are in `docs/home-location-review/`.
