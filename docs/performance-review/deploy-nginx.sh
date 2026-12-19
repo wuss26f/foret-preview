@@ -1,20 +1,39 @@
 #!/usr/bin/env bash
-# Run on the Nginx server. Does not discard local changes or delete server files.
+# For a later approved deployment AFTER PR #23 has been merged. Not run by Codex.
 set -euo pipefail
-cd /home/wuss26f/foret-preview
-git fetch origin
-git switch main
-git pull --ff-only origin main
-sudo install -d /var/www/foretflagstaff/images /var/www/foretflagstaff/fonts
-sudo rsync -a --chmod=D755,F644 -- index.html ./*.css ./*.js menu-data.json site-data.json foret-menu.pdf /var/www/foretflagstaff/
-sudo rsync -a --chmod=D755,F644 -- images/ /var/www/foretflagstaff/images/
-for page_dir in about gallery hours-location menu; do
-  sudo install -d "/var/www/foretflagstaff/$page_dir"
-  sudo rsync -a --chmod=D755,F644 -- "$page_dir/" "/var/www/foretflagstaff/$page_dir/"
+site_source=/home/wuss26f/foret-preview
+site_target=/var/www/foretflagstaff
+
+git -C "$site_source" fetch origin
+git -C "$site_source" switch main
+git -C "$site_source" pull --ff-only origin main
+
+# Stop before copying if main does not yet contain the complete redesign.
+for page in index.html about/index.html gallery/index.html hours-location/index.html \
+  menu/index.html menu/breakfast/index.html menu/lunch/index.html menu/sides/index.html \
+  menu/cocktails/index.html menu/coffee/index.html menu/matcha-tea/index.html \
+  menu/juice-extras/index.html; do
+  test -f "$site_source/$page"
 done
-sudo rsync -a --chmod=D755,F644 -- fonts/ /var/www/foretflagstaff/fonts/
-# Static files require no Nginx configuration reload.
-test -f /var/www/foretflagstaff/images/foret-owner-header-1227.webp
-test -f /var/www/foretflagstaff/images/foret-gallery-burrito-full.jpeg
+test -f "$site_source/images/instagram-color.svg"
+
+sudo install -d -m 0755 "$site_target"
+# Explicit runtime allowlist: no repository metadata, review files, or build tools.
+for directory in images about gallery hours-location menu; do
+  sudo install -d -m 0755 "$site_target/$directory"
+  sudo cp -a -- "$site_source/$directory/." "$site_target/$directory/"
+done
+for file in site.css navigation.js gallery.js foret-menu.pdf; do
+  sudo cp -a -- "$site_source/$file" "$site_target/"
+done
+# Copy the new homepage after its supporting files are available.
+sudo cp -a -- "$site_source/index.html" "$site_target/index.html"
+
+sudo chown -R root:root "$site_target"
+sudo find "$site_target" -type d -exec chmod 0755 {} +
+sudo find "$site_target" -type f -exec chmod 0644 {} +
+sudo restorecon -RFv "$site_target"
+sudo nginx -t
+# Static file updates do not need an Nginx reload.
 printf 'Deployed commit: '
-git rev-parse HEAD
+git -C "$site_source" rev-parse HEAD

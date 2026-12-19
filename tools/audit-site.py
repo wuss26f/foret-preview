@@ -14,6 +14,8 @@ class P(HTMLParser):
  def handle_data(self,d):self.text.append(d)
 for f in files:
  p=P();html=f.read_text();p.feed(html);assert len(p.ids)==len(set(p.ids)),f
+ ig=re.findall(r'<a\b[^>]*href="https://www\.instagram\.com/[^"]*"[^>]*>.*?</a>',html,re.S)
+ assert ig and all(link.count('class="instagram-icon"')==1 for link in ig),(f,'Instagram icon')
  for link in p.links:
   u=urlsplit(link)
   if u.scheme or u.netloc:continue

@@ -69,3 +69,7 @@ Audit: `python3 tools/audit-site.py`. Browser checks: `node tools/verify-site.cj
 | Lightbox | [View](desktop-lightbox.png) | [View](android-lightbox.png) |
 
 No merge, GitHub Pages publication or Nginx deployment is authorized for this review branch.
+
+## Instagram and deployment update
+
+Full-color Instagram icons are now present in all 38 Instagram links across the 12 pages, including mobile navigation, footers, About and Contact. The icon retains its brand colors without a tint; the café palette is unchanged. See desktop-instagram-check.png and android-instagram-check.png. Holiday and slogan audits still pass. The deployment script now uses cp exclusively and includes all nested pages, all image assets, permissions and restorecon; see DEPLOY-CP.md. It has not been executed on production.
