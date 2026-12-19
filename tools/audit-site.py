@@ -8,9 +8,10 @@ class P(HTMLParser):
  def handle_starttag(self,t,attrs):
   d=dict(attrs)
   if 'id'in d:self.ids.append(d['id'])
-  for a in ['href','src','data-full']:
+  for a in ['href','src','data-full','data-src']:
    if a in d:self.links.append(d[a])
-  if 'srcset'in d:self.links.extend(p.strip().split()[0] for p in d['srcset'].split(','))
+  for attr in ['srcset','data-srcset']:
+   if attr in d:self.links.extend(p.strip().split()[0] for p in d[attr].split(','))
  def handle_data(self,d):self.text.append(d)
 for f in files:
  p=P();html=f.read_text();p.feed(html);assert len(p.ids)==len(set(p.ids)),f

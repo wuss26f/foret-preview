@@ -135,5 +135,34 @@
     "backdrop": "#13291fcc",
     "shadow": "#284a3e22"
   },
-  "map_embed": "https://www.google.com/maps?q=For%C3%AAt%2C%202%20S%20Beaver%20Street%20%23170%2C%20Flagstaff%2C%20AZ%2086001&output=embed"
+  "map_embed": "https://www.google.com/maps?q=For%C3%AAt%2C%202%20S%20Beaver%20Street%20%23170%2C%20Flagstaff%2C%20AZ%2086001&output=embed",
+  "hero_slides": [
+    {
+      "src": "images/foret-hero-croissants-1219.webp",
+      "srcset": "images/foret-hero-croissants-480.webp 480w, images/foret-hero-croissants-768.webp 768w, images/foret-hero-croissants-1219.webp 1219w",
+      "width": "1219",
+      "height": "1222",
+      "alt": "Golden croissants freshly baked at Forêt",
+      "focal_desktop": "50% 52%",
+      "focal_mobile": "50% 52%"
+    },
+    {
+      "src": "images/foret-hero-breakfast-915.webp",
+      "srcset": "images/foret-hero-breakfast-480.webp 480w, images/foret-hero-breakfast-768.webp 768w, images/foret-hero-breakfast-915.webp 915w",
+      "width": "915",
+      "height": "1216",
+      "alt": "Breakfast burrito, toast and iced coffee at Forêt",
+      "focal_desktop": "50% 72%",
+      "focal_mobile": "50% 64%"
+    },
+    {
+      "src": "images/foret-hero-latte-1220.webp",
+      "srcset": "images/foret-hero-latte-480.webp 480w, images/foret-hero-latte-768.webp 768w, images/foret-hero-latte-1220.webp 1220w",
+      "width": "1220",
+      "height": "1219",
+      "alt": "Creamy latte with leaf-shaped foam art in a glass mug",
+      "focal_desktop": "50% 53%",
+      "focal_mobile": "50% 52%"
+    }
+  ]
 }

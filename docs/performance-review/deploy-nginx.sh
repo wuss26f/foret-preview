@@ -17,6 +17,7 @@ for page in index.html about/index.html gallery/index.html hours-location/index.
 done
 test -f "$site_source/images/instagram-color.svg"
 grep -q 'class="wrap home-gallery"' "$site_source/index.html"
+test -f "$site_source/hero-slideshow.js"
 grep -q 'id="hours-location"' "$site_source/index.html"
 
 sudo install -d -m 0755 "$site_target"
@@ -25,7 +26,7 @@ for directory in images about gallery hours-location menu; do
   sudo install -d -m 0755 "$site_target/$directory"
   sudo cp -a -- "$site_source/$directory/." "$site_target/$directory/"
 done
-for file in site.css navigation.js gallery.js foret-menu.pdf; do
+for file in site.css navigation.js gallery.js hero-slideshow.js foret-menu.pdf; do
   sudo cp -a -- "$site_source/$file" "$site_target/"
 done
 # Copy the new homepage after its supporting files are available.

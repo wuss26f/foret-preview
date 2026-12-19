@@ -1,0 +1,162 @@
+[
+  {
+    "device": "desktop",
+    "variant": "before",
+    "lcp": 2176,
+    "cls": 0,
+    "transferredBytes": 1410677,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 135.59999999962747,
+        "bytes": 573186
+      }
+    ],
+    "originalPhotoRequests": [],
+    "thumbnailRequests": [
+      {
+        "name": "guest-latte-clear-800.webp",
+        "bytes": 136366
+      },
+      {
+        "name": "guest-avocado-clear-800.webp",
+        "bytes": 160914
+      },
+      {
+        "name": "foret-gallery-burrito-800.webp",
+        "bytes": 94512
+      },
+      {
+        "name": "guest-matcha-clear-800.webp",
+        "bytes": 115208
+      },
+      {
+        "name": "foret-gallery-salads-800.webp",
+        "bytes": 188358
+      },
+      {
+        "name": "foret-gallery-three-drinks-800.webp",
+        "bytes": 87182
+      }
+    ]
+  },
+  {
+    "device": "desktop",
+    "variant": "after",
+    "lcp": 3544,
+    "cls": 0,
+    "transferredBytes": 1926783,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 167.29999999981374,
+        "bytes": 573186
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 3546.2999999998137,
+        "bytes": 210956
+      },
+      {
+        "name": "foret-hero-breakfast-915.webp",
+        "start": 9561.299999999814,
+        "bytes": 296554
+      }
+    ],
+    "originalPhotoRequests": [],
+    "thumbnailRequests": [
+      {
+        "name": "guest-latte-clear-800.webp",
+        "bytes": 136366
+      },
+      {
+        "name": "guest-avocado-clear-800.webp",
+        "bytes": 160914
+      },
+      {
+        "name": "foret-gallery-burrito-800.webp",
+        "bytes": 94512
+      },
+      {
+        "name": "foret-gallery-salads-800.webp",
+        "bytes": 188358
+      },
+      {
+        "name": "foret-gallery-three-drinks-800.webp",
+        "bytes": 87182
+      },
+      {
+        "name": "guest-matcha-clear-800.webp",
+        "bytes": 115208
+      }
+    ]
+  },
+  {
+    "device": "android",
+    "variant": "before",
+    "lcp": 1604,
+    "cls": 0,
+    "transferredBytes": 935834,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 241.19999999925494,
+        "bytes": 420540
+      }
+    ],
+    "originalPhotoRequests": [],
+    "thumbnailRequests": [
+      {
+        "name": "guest-latte-clear-800.webp",
+        "bytes": 136366
+      },
+      {
+        "name": "guest-avocado-clear-800.webp",
+        "bytes": 160914
+      },
+      {
+        "name": "foret-gallery-burrito-800.webp",
+        "bytes": 94512
+      }
+    ]
+  },
+  {
+    "device": "android",
+    "variant": "after",
+    "lcp": 1864,
+    "cls": 0,
+    "transferredBytes": 1452069,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 211.09999999962747,
+        "bytes": 420540
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 1917.5,
+        "bytes": 210956
+      },
+      {
+        "name": "foret-hero-breakfast-915.webp",
+        "start": 7920.0999999996275,
+        "bytes": 296554
+      }
+    ],
+    "originalPhotoRequests": [],
+    "thumbnailRequests": [
+      {
+        "name": "guest-latte-clear-800.webp",
+        "bytes": 136366
+      },
+      {
+        "name": "guest-avocado-clear-800.webp",
+        "bytes": 160914
+      },
+      {
+        "name": "foret-gallery-burrito-800.webp",
+        "bytes": 94512
+      }
+    ]
+  }
+]

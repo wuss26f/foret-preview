@@ -1,0 +1,212 @@
+[
+  {
+    "run": 1,
+    "device": "desktop",
+    "variant": "before",
+    "lcp": 1904,
+    "cls": 0,
+    "transferredBytesAt5s": 1410677,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 148.90000000037253,
+        "bytes": 573186
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "device": "desktop",
+    "variant": "after",
+    "lcp": 1756,
+    "cls": 0,
+    "transferredBytesAt5s": 1630378,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 121.70000000018626,
+        "bytes": 573186
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 1599.2999999998137,
+        "bytes": 210956
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "device": "android",
+    "variant": "before",
+    "lcp": 1408,
+    "cls": 0,
+    "transferredBytesAt5s": 935834,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 146.6000000005588,
+        "bytes": 420540
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "device": "android",
+    "variant": "after",
+    "lcp": 1456,
+    "cls": 0,
+    "transferredBytesAt5s": 1155664,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 161.59999999962747,
+        "bytes": 420540
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 1394.699999999255,
+        "bytes": 210956
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "device": "desktop",
+    "variant": "before",
+    "lcp": 1584,
+    "cls": 0,
+    "transferredBytesAt5s": 1410548,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 118.79999999981374,
+        "bytes": 573186
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "device": "desktop",
+    "variant": "after",
+    "lcp": 1832,
+    "cls": 0,
+    "transferredBytesAt5s": 1630378,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 135.40000000037253,
+        "bytes": 573186
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 1651.1000000005588,
+        "bytes": 210956
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "device": "android",
+    "variant": "before",
+    "lcp": 1356,
+    "cls": 0,
+    "transferredBytesAt5s": 935834,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 140.3999999994412,
+        "bytes": 420540
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "device": "android",
+    "variant": "after",
+    "lcp": 1524,
+    "cls": 0,
+    "transferredBytesAt5s": 1155664,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 160,
+        "bytes": 420540
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 1426.5,
+        "bytes": 210956
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "device": "desktop",
+    "variant": "before",
+    "lcp": 1972,
+    "cls": 0,
+    "transferredBytesAt5s": 1410548,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 136,
+        "bytes": 573186
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "device": "desktop",
+    "variant": "after",
+    "lcp": 1856,
+    "cls": 0,
+    "transferredBytesAt5s": 1630378,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-1227.webp",
+        "start": 136.79999999981374,
+        "bytes": 573186
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 1621.5,
+        "bytes": 210956
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "device": "android",
+    "variant": "before",
+    "lcp": 1424,
+    "cls": 0,
+    "transferredBytesAt5s": 935834,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 194.79999999981374,
+        "bytes": 420540
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "device": "android",
+    "variant": "after",
+    "lcp": 1452,
+    "cls": 0,
+    "transferredBytesAt5s": 1155664,
+    "heroRequests": [
+      {
+        "name": "foret-owner-header-960.webp",
+        "start": 186,
+        "bytes": 420540
+      },
+      {
+        "name": "foret-hero-croissants-1219.webp",
+        "start": 1449.9000000003725,
+        "bytes": 210956
+      }
+    ]
+  }
+]

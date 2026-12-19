@@ -36,8 +36,8 @@ def footer(prefix):
 def shell(file, title, active, content, description, gallery=False):
     prefix='../'*len(Path(file).parent.parts) or './'
     html=f'''<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{e(description)}"><title>{e(title)} | Forêt Flagstaff</title><link rel="stylesheet" href="{prefix}site.css?v=4"></head>
-<body data-page="{active}" data-root="{prefix}"><a class="skip" href="#main">Skip to content</a>{header(prefix,active)}<main id="main" tabindex="-1">{content}</main>{footer(prefix)}<script src="{prefix}navigation.js?v=3" defer></script>'''+(f'<script src="{prefix}gallery.js?v=4" defer></script>' if gallery else '')+'</body></html>\n'
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{e(description)}"><title>{e(title)} | Forêt Flagstaff</title><link rel="stylesheet" href="{prefix}site.css?v=5"></head>
+<body data-page="{active}" data-root="{prefix}"><a class="skip" href="#main">Skip to content</a>{header(prefix,active)}<main id="main" tabindex="-1">{content}</main>{footer(prefix)}<script src="{prefix}navigation.js?v=3" defer></script>'''+(f'<script src="{prefix}hero-slideshow.js?v=1" defer></script><script src="{prefix}gallery.js?v=4" defer></script>' if gallery else '')+'</body></html>\n'
     target=ROOT/file;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(html)
 def menu_page(file, category):
     prefix='../'*len(Path(file).parent.parts)
@@ -49,9 +49,20 @@ def menu_page(file, category):
     advisories=''.join('<p>'+e(note)+'</p>' for note in DATA['advisories'])
     content=f'''<div class="wrap menu-page"><div class="page-heading"><p class="eyebrow">Menu</p><h1>{e(category['title'])}</h1>{'<p class="menu-subtitle">'+e(category['subtitle'])+'</p>' if category.get('subtitle') else ''}</div><nav class="menu-categories" aria-label="Menu categories">{categories}</nav><section class="menu-items" aria-label="{e(category['title'])} items">{''.join(items)}</section>{'<p class="syrup-note">'+e(category['extra'])+'</p>' if category.get('extra') else ''}<div class="menu-advisories">{advisories}<p>{e(DATA['menu_notice'])}</p><a class="text-link" href="{prefix}foret-menu.pdf" target="_blank" rel="noopener">Download original menu PDF {icon()}<span class="sr-only"> (opens in a new tab)</span></a></div></div>'''
     shell(file,category['title']+' menu','menu',content,category['title']+' menu at Forêt in downtown Flagstaff.')
+def hero_slideshow():
+    slides=[dict(DATA['hero'],focal_desktop='50% 40%',focal_mobile='50% 42%')]+DATA['hero_slides']
+    artwork=[];buttons=[]
+    for i,meta in enumerate(slides):
+        photo={k:v for k,v in meta.items() if not k.startswith('focal_')}
+        tag=image(photo,'./',i==0,'100vw')
+        if i: tag=tag.replace(' src=', ' data-src=').replace(' srcset=', ' data-srcset=').replace(' loading="lazy"','')
+        artwork.append(f'<div class="hero-slide{" is-current" if i==0 else ""}" data-slide="{i}" aria-hidden="{"false" if i==0 else "true"}" style="--focal-desktop:{meta["focal_desktop"]};--focal-mobile:{meta["focal_mobile"]}">{tag}</div>')
+        buttons.append(f'<button type="button" class="hero-indicator" aria-label="Show photo {i+1} of {len(slides)}: {e(meta["alt"])}" aria-pressed="{"true" if i==0 else "false"}" data-select="{i}"><span aria-hidden="true"></span></button>')
+    return '<section class="home-hero" aria-label="Photographs of Forêt" aria-roledescription="carousel">'+''.join(artwork)+'<div class="hero-controls" hidden><div class="hero-indicators" role="group" aria-label="Choose a photograph">'+''.join(buttons)+'</div><button class="hero-playback" type="button" aria-label="Pause slideshow"><svg class="hero-pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg class="hero-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg></button></div><span class="hero-status sr-only" aria-live="polite" aria-atomic="true"></span></section>'
+
 def build():
     prefix='./'
-    home=f'''<section class="home-hero" aria-label="Forêt storefront">{image(DATA['hero'],prefix,True,'100vw')}</section><section class="wrap home-intro"><div><p class="eyebrow">Downtown Flagstaff</p><h1>A French-inspired café.</h1></div><div><p>Coffee, pastries, breakfast and lunch at 2 S Beaver Street.</p><div class="actions"><a class="text-link" href="./menu/">Menu {icon()}</a><a class="text-link" href="./#hours-location">Hours &amp; Location {icon()}</a></div></div></section>'''
+    home=f'''{hero_slideshow()}<section class="wrap home-intro"><div><p class="eyebrow">Downtown Flagstaff</p><h1>A French-inspired café.</h1></div><div><p>Coffee, pastries, breakfast and lunch at 2 S Beaver Street.</p><div class="actions"><a class="text-link" href="./menu/">Menu {icon()}</a><a class="text-link" href="./#hours-location">Hours &amp; Location {icon()}</a></div></div></section>'''
 
     prefix='../'
     about=f'''<section class="wrap about-page"><div class="about-photo">{image(DATA['interior'],'../',True,'(max-width: 760px) calc(100vw - 40px), 48vw')}</div><div class="about-copy"><p class="eyebrow">Flagstaff, Arizona</p><h1>About Forêt</h1><p>Forêt is a French-inspired café in downtown Flagstaff, serving coffee, fresh pastries, breakfast and lunch on South Beaver Street.</p><div class="actions"><a class="text-link" href="../menu/">Menu {icon()}</a><a class="text-link" href="../#hours-location">Hours &amp; Location {icon()}</a></div><a class="text-link" href="{DATA['instagram']}" target="_blank" rel="noopener noreferrer">{instagram_icon(prefix)} Instagram {icon()}<span class="sr-only"> (opens in a new tab)</span></a></div></section>'''
