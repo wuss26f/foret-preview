@@ -17,13 +17,14 @@ def image(meta, prefix, primary=False, sizes=None):
     attrs['loading'] = 'eager' if primary else 'lazy'
     attrs.pop('fetchpriority',None)
     if primary: attrs['fetchpriority']='high'
+    elif attrs.get('data-full'): attrs['fetchpriority']='low'
     attrs['decoding']='async'
     if sizes: attrs['sizes']=sizes
     return '<img '+ ' '.join(f'{k}="{e(v)}"' for k,v in attrs.items())+'>'
 def instagram_icon(prefix):
     return f'<img class="instagram-icon" src="{prefix}images/instagram-color.svg" width="20" height="20" alt="" aria-hidden="true">'
 def nav(prefix, active):
-    links=[('Home','home',''),('Menu','menu','menu/'),('About','about','about/'),('Gallery','gallery','gallery/'),('Hours & Location','location','hours-location/')]
+    links=[('Home','home',''),('Menu','menu','menu/'),('About','about','about/'),('Hours & Location','location','hours-location/')]
     return ''.join(f'<a href="{e(prefix+url)}"'+(' aria-current="page"' if key==active else '')+f'>{e(label)}</a>' for label,key,url in links)+f'<a href="{e(DATA["instagram"])}" target="_blank" rel="noopener noreferrer">{instagram_icon(prefix)} Instagram {icon()}<span class="sr-only"> (opens in a new tab)</span></a>'
 def header(prefix, active):
     logo=dict(DATA['logo']);logo['sizes']='112px';logo.pop('loading',None)
@@ -35,8 +36,8 @@ def footer(prefix):
 def shell(file, title, active, content, description, gallery=False):
     prefix='../'*len(Path(file).parent.parts) or './'
     html=f'''<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{e(description)}"><title>{e(title)} | Forêt Flagstaff</title><link rel="stylesheet" href="{prefix}site.css?v=2"></head>
-<body data-page="{active}" data-root="{prefix}"><a class="skip" href="#main">Skip to content</a>{header(prefix,active)}<main id="main" tabindex="-1">{content}</main>{footer(prefix)}<script src="{prefix}navigation.js?v=1" defer></script>'''+(f'<script src="{prefix}gallery.js?v=3" defer></script>' if gallery else '')+'</body></html>\n'
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{e(description)}"><title>{e(title)} | Forêt Flagstaff</title><link rel="stylesheet" href="{prefix}site.css?v=3"></head>
+<body data-page="{active}" data-root="{prefix}"><a class="skip" href="#main">Skip to content</a>{header(prefix,active)}<main id="main" tabindex="-1">{content}</main>{footer(prefix)}<script src="{prefix}navigation.js?v=2" defer></script>'''+(f'<script src="{prefix}gallery.js?v=4" defer></script>' if gallery else '')+'</body></html>\n'
     target=ROOT/file;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(html)
 def menu_page(file, category):
     prefix='../'*len(Path(file).parent.parts)
@@ -51,15 +52,18 @@ def menu_page(file, category):
 def build():
     prefix='./'
     home=f'''<section class="home-hero" aria-label="Forêt storefront">{image(DATA['hero'],prefix,True,'100vw')}</section><section class="wrap home-intro"><div><p class="eyebrow">Downtown Flagstaff</p><h1>A French-inspired café.</h1></div><div><p>Coffee, pastries, breakfast and lunch at 2 S Beaver Street.</p><div class="actions"><a class="text-link" href="./menu/">Menu {icon()}</a><a class="text-link" href="./hours-location/">Hours &amp; Location {icon()}</a></div></div></section>'''
-    shell('index.html','Home','home',home,'Forêt is a French-inspired café in downtown Flagstaff, serving coffee, pastries, breakfast and lunch.')
+
     prefix='../'
     about=f'''<section class="wrap about-page"><div class="about-photo">{image(DATA['interior'],'../',True,'(max-width: 760px) calc(100vw - 40px), 48vw')}</div><div class="about-copy"><p class="eyebrow">Flagstaff, Arizona</p><h1>About Forêt</h1><p>Forêt is a French-inspired café in downtown Flagstaff, serving coffee, fresh pastries, breakfast and lunch on South Beaver Street.</p><div class="actions"><a class="text-link" href="../menu/">Menu {icon()}</a><a class="text-link" href="../hours-location/">Hours &amp; Location {icon()}</a></div><a class="text-link" href="{DATA['instagram']}" target="_blank" rel="noopener noreferrer">{instagram_icon(prefix)} Instagram {icon()}<span class="sr-only"> (opens in a new tab)</span></a></div></section>'''
     shell('about/index.html','About','about',about,'About Forêt, a French-inspired café on South Beaver Street in downtown Flagstaff.')
     tiles=[]
     for meta in DATA['gallery']:
-        tiles.append(f'<button type="button" class="gallery-photo" aria-label="Enlarge: {e(meta["alt"])}">{image(meta,"../",False,"(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px")}</button>')
-    gallery='<section class="wrap gallery-page" id="gallery"><div class="page-heading"><h1>Gallery</h1><p>Select a photograph to view the full image.</p></div><div class="photo-grid">'+''.join(tiles)+'</div></section>'
-    shell('gallery/index.html','Gallery','gallery',gallery,'Café and food photographs from Forêt in Flagstaff.',True)
+        tiles.append(f'<button type="button" class="gallery-photo" aria-label="Enlarge: {e(meta["alt"])}">{image(meta,"./",False,"(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px").replace("<img ", "<img hidden ", 1)}</button>')
+    home += '<section class="wrap home-gallery" id="gallery" aria-label="Café photographs"><div class="photo-grid">'+''.join(tiles)+'</div><noscript><style>.photo-grid img[hidden]{display:block}</style></noscript></section>'
+    shell('index.html','Home','home',home,'Forêt is a French-inspired café in downtown Flagstaff, serving coffee, pastries, breakfast and lunch.',True)
+    # Static hosting fallback; production can use an exact Nginx 301 instead.
+    (ROOT/'gallery').mkdir(exist_ok=True)
+    (ROOT/'gallery/index.html').write_text('''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0; url=../#gallery"><title>Photos | Forêt Flagstaff</title></head><body><p>The photos are now on the home page. <a href="../#gallery">View photos</a>.</p></body></html>\n''')
     location=f'''<section class="wrap location-page"><div class="page-heading"><h1>Hours &amp; Location</h1></div><div class="location-grid"><section><h2>Address</h2><address>{e(DATA['address'][0])}<br>{e(DATA['address'][1])}</address><a class="text-link" href="{e(DATA['directions'])}" target="_blank" rel="noopener noreferrer">Directions {icon()}<span class="sr-only"> (opens in a new tab)</span></a></section><div><section class="location-detail"><h2>Hours</h2><p>{e(DATA['hours'])}</p></section><section class="location-detail"><h2>Contact</h2><a href="{DATA['telephone_href']}">{e(DATA['telephone'])}</a><br><a class="text-link" href="{DATA['instagram']}" target="_blank" rel="noopener noreferrer">{instagram_icon(prefix)} Instagram {icon()}<span class="sr-only"> (opens in a new tab)</span></a></section></div></div></section>'''
     shell('hours-location/index.html','Hours & Location','location',location,'Forêt address, café hours, telephone and directions in downtown Flagstaff.')
     menu_page('menu/index.html',MENU[0])

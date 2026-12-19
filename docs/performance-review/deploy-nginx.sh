@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# For a later approved deployment AFTER PR #23 has been merged. Not run by Codex.
+# For a later approved deployment AFTER the homepage-photo PR has been merged. Not run by Codex.
 set -euo pipefail
 site_source=/home/wuss26f/foret-preview
 site_target=/var/www/foretflagstaff
@@ -16,6 +16,7 @@ for page in index.html about/index.html gallery/index.html hours-location/index.
   test -f "$site_source/$page"
 done
 test -f "$site_source/images/instagram-color.svg"
+grep -q 'class="wrap home-gallery"' "$site_source/index.html"
 
 sudo install -d -m 0755 "$site_target"
 # Explicit runtime allowlist: no repository metadata, review files, or build tools.

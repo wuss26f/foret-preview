@@ -11,7 +11,7 @@
   }
   // Compatibility only for old homepage section bookmarks. All primary links are ordinary URLs.
   if (document.body.dataset.page === 'home') {
-    const routes = {'#menu':'menu/','#breakfast':'menu/breakfast/','#story':'about/','#about':'about/','#gallery':'gallery/','#visit':'hours-location/','#hours':'hours-location/'};
+    const routes = {'#menu':'menu/','#breakfast':'menu/breakfast/','#story':'about/','#about':'about/','#visit':'hours-location/','#hours':'hours-location/'};
     const redirect = () => { const route = routes[location.hash]; if (route) { const target = new URL(route, document.baseURI); target.search = location.search; location.replace(target.href); } };
     window.addEventListener('hashchange', redirect);
     redirect();
