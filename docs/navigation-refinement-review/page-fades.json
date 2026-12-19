@@ -1,0 +1,40 @@
+{
+  "desktop": {
+    "native": {
+      "animations": [
+        {
+          "pseudo": "::view-transition-old(root)",
+          "duration": 250
+        }
+      ],
+      "menuHit": true,
+      "liveHit": {
+        "hit": true,
+        "active": false
+      }
+    },
+    "anchorIntermediatePositions": 36,
+    "anchorTop": 181.375,
+    "reducedMotionDisablesPageFade": true,
+    "errors": []
+  },
+  "android": {
+    "native": {
+      "animations": [
+        {
+          "pseudo": "::view-transition-old(root)",
+          "duration": 250
+        }
+      ],
+      "menuHit": true,
+      "liveHit": {
+        "hit": true,
+        "active": false
+      }
+    },
+    "anchorIntermediatePositions": 48,
+    "anchorTop": 153.234375,
+    "reducedMotionDisablesPageFade": true,
+    "errors": []
+  }
+}
