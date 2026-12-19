@@ -1,0 +1,76 @@
+[
+  {
+    "device": "desktop",
+    "variant": "before",
+    "lcp": 1856,
+    "cls": 0,
+    "transferredBytes": 639659,
+    "originalPhotoRequests": [],
+    "thumbnailRequests": []
+  },
+  {
+    "device": "desktop",
+    "variant": "after",
+    "lcp": 1868,
+    "cls": 0,
+    "transferredBytes": 1429189,
+    "originalPhotoRequests": [],
+    "thumbnailRequests": [
+      {
+        "name": "guest-latte-clear-800.webp",
+        "bytes": 136366
+      },
+      {
+        "name": "guest-avocado-clear-800.webp",
+        "bytes": 160914
+      },
+      {
+        "name": "foret-gallery-burrito-800.webp",
+        "bytes": 94512
+      },
+      {
+        "name": "foret-gallery-salads-800.webp",
+        "bytes": 188358
+      },
+      {
+        "name": "guest-matcha-clear-800.webp",
+        "bytes": 115208
+      },
+      {
+        "name": "foret-gallery-three-drinks-800.webp",
+        "bytes": 87182
+      }
+    ]
+  },
+  {
+    "device": "android",
+    "variant": "before",
+    "lcp": 1672,
+    "cls": 0,
+    "transferredBytes": 555122,
+    "originalPhotoRequests": [],
+    "thumbnailRequests": []
+  },
+  {
+    "device": "android",
+    "variant": "after",
+    "lcp": 1860,
+    "cls": 0,
+    "transferredBytes": 933778,
+    "originalPhotoRequests": [],
+    "thumbnailRequests": [
+      {
+        "name": "guest-latte-clear-800.webp",
+        "bytes": 136366
+      },
+      {
+        "name": "guest-avocado-clear-800.webp",
+        "bytes": 160914
+      },
+      {
+        "name": "foret-gallery-burrito-800.webp",
+        "bytes": 94512
+      }
+    ]
+  }
+]

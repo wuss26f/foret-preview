@@ -2,6 +2,15 @@
   'use strict';
   const photos = Array.from(document.querySelectorAll('#gallery .photo-grid > button.gallery-photo'));
   if (!photos.length) return;
+  // Native lazy loading may fetch nearby photos immediately. Wait for the hero
+  // first, unless the visitor scrolls directly to the grid. No-JS uses the CSS fallback.
+  const reveal = () => photos.forEach(photo => { photo.querySelector('img').hidden = false; });
+  const hero = document.querySelector('.home-hero img');
+  if (hero && !hero.complete) {
+    hero.addEventListener('load', reveal, {once:true});
+    hero.addEventListener('error', reveal, {once:true});
+    window.addEventListener('scroll', reveal, {once:true, passive:true});
+  } else reveal();
   const dialog = document.createElement('dialog');
   dialog.className = 'photo-dialog';
   dialog.setAttribute('aria-label', 'Café photo viewer');

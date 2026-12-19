@@ -1,0 +1,55 @@
+{
+  "desktop": {
+    "sequence": "Storefront → croissants → breakfast → latte → storefront",
+    "heroHeight": 740,
+    "sampledFrames": 709,
+    "actualCrossfades": true,
+    "noBlankFrames": true,
+    "stableHeight": true,
+    "manualAllFour": true,
+    "pausePlay": true,
+    "keyboardFocusPause": true,
+    "simulatedHiddenTabPause": true,
+    "reducedMotion": true,
+    "widths": [
+      320,
+      360,
+      412,
+      600,
+      760,
+      960,
+      1440,
+      1920
+    ],
+    "errors": [],
+    "pngRequests": 0,
+    "fullGalleryRequests": 0
+  },
+  "android": {
+    "sequence": "Storefront → croissants → breakfast → latte → storefront",
+    "heroHeight": 520.171875,
+    "sampledFrames": 1543,
+    "actualCrossfades": true,
+    "noBlankFrames": true,
+    "stableHeight": true,
+    "manualAllFour": true,
+    "pausePlay": true,
+    "keyboardFocusPause": true,
+    "simulatedHiddenTabPause": true,
+    "reducedMotion": true,
+    "widths": [
+      320,
+      360,
+      412,
+      600,
+      760,
+      960,
+      1440,
+      1920
+    ],
+    "errors": [],
+    "pngRequests": 0,
+    "fullGalleryRequests": 0
+  },
+  "noJavaScript": "Storefront visible; inactive controls hidden"
+}

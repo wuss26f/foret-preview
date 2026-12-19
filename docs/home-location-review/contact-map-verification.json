@@ -1,0 +1,12 @@
+{
+  "desktop": {
+    "navigationFontPx": 17,
+    "mapFrameUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sFor%C3%AAt,+2+S+Beaver+Street+%23170,+Flagstaff,+AZ+86001",
+    "mapText": "Keyboard shortcuts\nMap data ©2026 Google\nTerms\nReport a map error"
+  },
+  "android": {
+    "navigationFontPx": 17,
+    "mapFrameUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sFor%C3%AAt,+2+S+Beaver+Street+%23170,+Flagstaff,+AZ+86001",
+    "mapText": "Keyboard shortcuts\nMap data ©2026 Google\nTerms"
+  }
+}

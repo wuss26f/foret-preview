@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# For a later approved deployment AFTER PR #23 has been merged. Not run by Codex.
+# For a later approved deployment AFTER the homepage-photo PR has been merged. Not run by Codex.
 set -euo pipefail
 site_source=/home/wuss26f/foret-preview
 site_target=/var/www/foretflagstaff
@@ -16,6 +16,9 @@ for page in index.html about/index.html gallery/index.html hours-location/index.
   test -f "$site_source/$page"
 done
 test -f "$site_source/images/instagram-color.svg"
+grep -q 'class="wrap home-gallery"' "$site_source/index.html"
+test -f "$site_source/hero-slideshow.js"
+grep -q 'id="hours-location"' "$site_source/index.html"
 
 sudo install -d -m 0755 "$site_target"
 # Explicit runtime allowlist: no repository metadata, review files, or build tools.
@@ -23,7 +26,7 @@ for directory in images about gallery hours-location menu; do
   sudo install -d -m 0755 "$site_target/$directory"
   sudo cp -a -- "$site_source/$directory/." "$site_target/$directory/"
 done
-for file in site.css navigation.js gallery.js foret-menu.pdf; do
+for file in site.css navigation.js gallery.js hero-slideshow.js foret-menu.pdf; do
   sudo cp -a -- "$site_source/$file" "$site_target/"
 done
 # Copy the new homepage after its supporting files are available.
