@@ -1,0 +1,34 @@
+{
+  "desktop": {
+    "directPages": 12,
+    "refreshedPages": 12,
+    "subpathPages": 12,
+    "menuItems": 58,
+    "breakfastItems": 14,
+    "coffeeItems": 11,
+    "galleryPhotos": 6,
+    "keyboardGallery": true,
+    "mobileNavigation": true,
+    "legacyBookmarks": 4,
+    "errors": [],
+    "bad": []
+  },
+  "android": {
+    "directPages": 12,
+    "refreshedPages": 12,
+    "subpathPages": 12,
+    "menuItems": 58,
+    "breakfastItems": 14,
+    "coffeeItems": 11,
+    "galleryPhotos": 6,
+    "keyboardGallery": true,
+    "mobileNavigation": true,
+    "legacyBookmarks": 4,
+    "errors": [],
+    "bad": []
+  },
+  "noJavaScript": {
+    "menuContent": true,
+    "nativeMobileNavigation": true
+  }
+}

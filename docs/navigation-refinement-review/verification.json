@@ -1,0 +1,207 @@
+{
+  "desktop": {
+    "activeTab": {
+      "font": 19,
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(40, 74, 62)",
+      "border": "rgb(40, 74, 62)",
+      "padding": "13px 20px"
+    },
+    "panel": {
+      "background": "rgba(0, 0, 0, 0)",
+      "shadow": "none",
+      "border": "0px"
+    },
+    "nativeTransitions": {
+      "reveal": true,
+      "swap": "true",
+      "animations": [
+        {
+          "pseudo": "::view-transition-old(root)",
+          "duration": 250
+        }
+      ],
+      "interactiveDuringFade": true,
+      "support": true
+    },
+    "scrollbars": {
+      "width": "none",
+      "overflow": "visible",
+      "scroll": "smooth"
+    },
+    "anchorTop": 181.375,
+    "openingOpacity": [
+      0,
+      0,
+      0.220237,
+      0.408433,
+      0.802369,
+      0.873635,
+      0.983397,
+      1,
+      1
+    ],
+    "closingOpacity": [
+      {
+        "opacity": 1,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 1,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.778788,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.591677,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.423992,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.197681,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.00387988,
+        "open": false,
+        "pointer": "none"
+      }
+    ],
+    "history": true,
+    "newTab": true,
+    "rapidNavigation": true,
+    "reopenDuringExit": true,
+    "allSevenTabsFit": true,
+    "errors": [],
+    "reducedMotion": true
+  },
+  "android": {
+    "activeTab": {
+      "font": 16,
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(40, 74, 62)",
+      "border": "rgb(40, 74, 62)",
+      "padding": "12px 14px"
+    },
+    "panel": {
+      "background": "rgba(0, 0, 0, 0)",
+      "shadow": "none",
+      "border": "0px"
+    },
+    "nativeTransitions": {
+      "reveal": true,
+      "swap": "true",
+      "animations": [
+        {
+          "pseudo": "::view-transition-old(root)",
+          "duration": 250
+        }
+      ],
+      "interactiveDuringFade": true,
+      "support": true
+    },
+    "scrollbars": {
+      "width": "none",
+      "overflow": "visible",
+      "scroll": "smooth"
+    },
+    "anchorTop": 153.234375,
+    "openingOpacity": [
+      0,
+      0,
+      0,
+      0.0706677,
+      0.220811,
+      0.409018,
+      0.705024,
+      0.802135,
+      0.873464,
+      0.924857,
+      0.960365,
+      0.983452,
+      0.996102,
+      1
+    ],
+    "closingOpacity": [
+      {
+        "opacity": 1,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 1,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.929372,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.591048,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.424375,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.294344,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.197398,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.126557,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.0751588,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.0396451,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0.0165539,
+        "open": false,
+        "pointer": "none"
+      },
+      {
+        "opacity": 0,
+        "open": false,
+        "pointer": "none"
+      }
+    ],
+    "history": true,
+    "newTab": true,
+    "rapidNavigation": true,
+    "reopenDuringExit": true,
+    "allSevenTabsFit": true,
+    "errors": [],
+    "reducedMotion": true
+  },
+  "noJavaScriptNavigation": true
+}

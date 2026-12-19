@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# For a later approved deployment AFTER the homepage-photo PR has been merged. Not run by Codex.
+# For a later approved deployment AFTER the navigation-refinement PR is merged. Not run by Codex.
 set -euo pipefail
 site_source=/home/wuss26f/foret-preview
 site_target=/var/www/foretflagstaff
@@ -20,6 +20,14 @@ grep -q 'class="wrap home-gallery"' "$site_source/index.html"
 test -f "$site_source/hero-slideshow.js"
 grep -q 'id="hours-location"' "$site_source/index.html"
 
+grep -q 'site.css?v=6' "$site_source/index.html"
+grep -q 'About forêt' "$site_source/about/index.html"
+sudo nginx -t
+site_backup="/var/backups/foretflagstaff/$(date +%Y%m%d-%H%M%S)"
+sudo install -d -m 0700 "$site_backup"
+sudo cp -a -- "$site_target" "$site_backup/site"
+sudo cp -a -- /etc/nginx "$site_backup/nginx"
+printf 'Backup: %s\n' "$site_backup"
 sudo install -d -m 0755 "$site_target"
 # Explicit runtime allowlist: no repository metadata, review files, or build tools.
 for directory in images about gallery hours-location menu; do
