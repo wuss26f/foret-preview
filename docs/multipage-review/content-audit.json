@@ -1,0 +1,34 @@
+{
+  "sourceCommit": "0d518b250ae55a50141b5244ff3f297b9a6a8fae",
+  "sourceItems": 58,
+  "currentItems": 58,
+  "itemsDeeplyEqual": true,
+  "itemsSHA256": "c4b0e1a6bea585cc9228befb52e203a6528b1e6052d2d9a3259ea1bd390019c0",
+  "advisoriesExactlyPreserved": true,
+  "categories": {
+    "Breakfast": 14,
+    "Lunch": 4,
+    "Sides": 6,
+    "Cocktails": 7,
+    "Coffee": 11,
+    "Matcha & tea": 9,
+    "Juice & extras": 7
+  },
+  "palette": {
+    "white": "#ffffff",
+    "green": "#284a3e",
+    "hover": "#365f4e",
+    "text": "#44574d",
+    "ink": "#111111",
+    "line": "#dce4dc",
+    "soft": "#f3f6f4",
+    "backdrop": "#13291fcc",
+    "shadow": "#284a3e22"
+  },
+  "approvedPhotoFilesUnchanged": true,
+  "extraChecks": {
+    "keyboardCategoryLinks": 7,
+    "prefixedLightboxOriginal": true,
+    "androidVerticalTouchScroll": true
+  }
+}

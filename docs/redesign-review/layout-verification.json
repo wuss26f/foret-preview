@@ -1,0 +1,108 @@
+{
+  "desktop": {
+    "nav": [
+      "Menu",
+      "About",
+      "Gallery",
+      "Visit",
+      "Instagram "
+    ],
+    "viewports": [
+      {
+        "width": 320,
+        "scroll": 320
+      },
+      {
+        "width": 360,
+        "scroll": 360
+      },
+      {
+        "width": 412,
+        "scroll": 412
+      },
+      {
+        "width": 600,
+        "scroll": 600
+      },
+      {
+        "width": 760,
+        "scroll": 760
+      },
+      {
+        "width": 960,
+        "scroll": 960
+      },
+      {
+        "width": 1280,
+        "scroll": 1280
+      },
+      {
+        "width": 1440,
+        "scroll": 1440
+      },
+      {
+        "width": 1920,
+        "scroll": 1920
+      }
+    ],
+    "errors": [],
+    "bad": [],
+    "originalPhotosDeferred": true,
+    "breakfastItems": 14,
+    "pages": 8,
+    "transferredPageBytes": 2179992
+  },
+  "android": {
+    "nav": [
+      "Menu",
+      "About",
+      "Gallery",
+      "Visit",
+      "Instagram "
+    ],
+    "viewports": [
+      {
+        "width": 320,
+        "scroll": 320
+      },
+      {
+        "width": 360,
+        "scroll": 360
+      },
+      {
+        "width": 412,
+        "scroll": 412
+      },
+      {
+        "width": 600,
+        "scroll": 600
+      },
+      {
+        "width": 760,
+        "scroll": 760
+      },
+      {
+        "width": 960,
+        "scroll": 960
+      },
+      {
+        "width": 1280,
+        "scroll": 1280
+      },
+      {
+        "width": 1440,
+        "scroll": 1440
+      },
+      {
+        "width": 1920,
+        "scroll": 1920
+      }
+    ],
+    "errors": [],
+    "bad": [],
+    "originalPhotosDeferred": true,
+    "breakfastItems": 14,
+    "pages": 8,
+    "transferredPageBytes": 2827678
+  }
+}

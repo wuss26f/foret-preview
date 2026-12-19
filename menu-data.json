@@ -1,7 +1,7 @@
 [
   {
     "title": "Breakfast",
-    "subtitle": "Served all day · A lovely way to begin",
+    "subtitle": "Served all day",
     "items": [
       {
         "name": "House granola",
@@ -26,13 +26,7 @@
         "price": "19",
         "desc": "Sausage patty, roasted Campari tomato, cheddar, fried egg, remoulade, brioche bun. Gem salad.",
         "diet": "GFA"
-      }
-    ]
-  },
-  {
-    "title": "A little more breakfast",
-    "subtitle": "Served all day · Sweet or savory?",
-    "items": [
+      },
       {
         "name": "Sausage & potatoes*",
         "price": "23",
@@ -62,13 +56,7 @@
         "price": "31",
         "desc": "Hot smoked honey glazed salmon, marinated heirloom cherry tomatoes, shaved fennel, chimichurri, remoulade & toast points.",
         "diet": "GFA"
-      }
-    ]
-  },
-  {
-    "title": "Little bites & weekends",
-    "subtitle": "À la carte · Make it your morning",
-    "items": [
+      },
       {
         "name": "Grilled cheese",
         "price": "8",
@@ -99,11 +87,12 @@
         "desc": "Available Friday, Saturday & Sunday. 12oz New York Strip, fried eggs, chimichurri, wilted spinach & roasted mushrooms.",
         "diet": "GF"
       }
-    ]
+    ],
+    "slug": "breakfast"
   },
   {
     "title": "Lunch",
-    "subtitle": "Starting at 11am · Stay a little longer",
+    "subtitle": "Starting at 11am",
     "items": [
       {
         "name": "Corn salad",
@@ -129,11 +118,12 @@
         "desc": "Wagyu patty, caramelized onions, Boursin cheese, Calabrian smoked maple aioli, brioche toast. Gem salad.",
         "diet": "GFA"
       }
-    ]
+    ],
+    "slug": "lunch"
   },
   {
-    "title": "On the side",
-    "subtitle": "A little extra something",
+    "title": "Sides",
+    "subtitle": "",
     "items": [
       {
         "name": "Brioche toast",
@@ -171,11 +161,12 @@
         "desc": "",
         "diet": ""
       }
-    ]
+    ],
+    "slug": "sides"
   },
   {
-    "title": "Cocktails & company",
-    "subtitle": "A toast to taking your time",
+    "title": "Cocktails",
+    "subtitle": "",
     "items": [
       {
         "name": "Mimosa",
@@ -219,11 +210,12 @@
         "desc": "",
         "diet": ""
       }
-    ]
+    ],
+    "slug": "cocktails"
   },
   {
     "title": "Coffee",
-    "subtitle": "Regular / Large · Your daily little ritual",
+    "subtitle": "Regular / Large",
     "items": [
       {
         "name": "Espresso",
@@ -266,13 +258,7 @@
         "price": "7 / 8",
         "desc": "Hot or iced. Espresso, oat milk, half-sweet pistachio.",
         "diet": ""
-      }
-    ]
-  },
-  {
-    "title": "Coffee, continued",
-    "subtitle": "Regular / Large · One more sip",
-    "items": [
+      },
       {
         "name": "Espresso sunrise",
         "price": "7.50",
@@ -297,11 +283,12 @@
         "desc": "",
         "diet": ""
       }
-    ]
+    ],
+    "slug": "coffee"
   },
   {
     "title": "Matcha & tea",
-    "subtitle": "Regular / Large · Something soothing",
+    "subtitle": "Regular / Large",
     "items": [
       {
         "name": "Matcha latte",
@@ -357,11 +344,12 @@
         "desc": "Lavender or Vanilla.",
         "diet": ""
       }
-    ]
+    ],
+    "slug": "matcha-tea"
   },
   {
-    "title": "Juice & little extras",
-    "subtitle": "Regular / Large · Make it yours",
+    "title": "Juice & extras",
+    "subtitle": "Regular / Large",
     "items": [
       {
         "name": "Fresh squeezed orange juice",
@@ -406,6 +394,7 @@
         "diet": ""
       }
     ],
-    "extra": "Flavored syrups: vanilla, lavender, rose, blackberry, peach, raspberry, mango, strawberry, kiwi, hazelnut, pistachio, toffee nut, honey, caramel sauce, chocolate sauce, SF vanilla."
+    "extra": "Flavored syrups: vanilla, lavender, rose, blackberry, peach, raspberry, mango, strawberry, kiwi, hazelnut, pistachio, toffee nut, honey, caramel sauce, chocolate sauce, SF vanilla.",
+    "slug": "juice-extras"
   }
 ]

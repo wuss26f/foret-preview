@@ -1,0 +1,138 @@
+{
+  "logo": {
+    "decoding": "async",
+    "src": "images/foret-transparent-logo-380.webp",
+    "srcset": "images/foret-transparent-logo-190.webp 190w, images/foret-transparent-logo-380.webp 380w, images/foret-transparent-logo-760.webp 760w",
+    "sizes": "(max-width: 760px) 112px, 112px",
+    "width": "1254",
+    "height": "1254",
+    "alt": "Forêt logo with mountains, pine trees, mushrooms, and café lettering"
+  },
+  "hero": {
+    "decoding": "async",
+    "src": "images/foret-owner-header-1227.webp",
+    "srcset": "images/foret-owner-header-640.webp 640w, images/foret-owner-header-960.webp 960w, images/foret-owner-header-1227.webp 1227w",
+    "sizes": "100vw",
+    "alt": "Forêt's storefront, hanging sign and sunny sidewalk on South Beaver Street",
+    "width": "1227",
+    "height": "1536",
+    "fetchpriority": "high",
+    "loading": "eager"
+  },
+  "interior": {
+    "decoding": "async",
+    "src": "images/foret-story-counter-original-916.webp",
+    "srcset": "images/foret-story-counter-original-480.webp 480w, images/foret-story-counter-original-640.webp 640w, images/foret-story-counter-original-916.webp 916w",
+    "sizes": "(max-width: 760px) calc(100vw - 40px), (max-width: 1480px) 43vw, 620px",
+    "alt": "Chalkboard café menus above Forêt’s display counter",
+    "width": "916",
+    "height": "1220",
+    "loading": "lazy"
+  },
+  "gallery": [
+    {
+      "decoding": "async",
+      "data-full": "images/guest-latte-clear.webp",
+      "src": "images/guest-latte-clear-800.webp",
+      "srcset": "images/guest-latte-clear-400.webp 400w, images/guest-latte-clear-800.webp 800w",
+      "sizes": "(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px",
+      "alt": "Latte with foam art in a glass cup on a wooden table",
+      "loading": "lazy",
+      "width": "1254",
+      "height": "1254",
+      "data-full-width": "1254",
+      "data-full-height": "1254"
+    },
+    {
+      "decoding": "async",
+      "data-full": "images/guest-avocado-clear.webp",
+      "src": "images/guest-avocado-clear-800.webp",
+      "srcset": "images/guest-avocado-clear-400.webp 400w, images/guest-avocado-clear-800.webp 800w",
+      "sizes": "(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px",
+      "alt": "Avocado toast topped with shaved vegetables, tomatoes and herbs",
+      "loading": "lazy",
+      "width": "1239",
+      "height": "1270",
+      "data-full-width": "1239",
+      "data-full-height": "1270"
+    },
+    {
+      "decoding": "async",
+      "data-full": "images/foret-gallery-burrito-full.jpeg",
+      "src": "images/foret-gallery-burrito-800.webp",
+      "srcset": "images/foret-gallery-burrito-400.webp 400w, images/foret-gallery-burrito-800.webp 800w",
+      "sizes": "(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px",
+      "alt": "Burrito halves served with green salad on a wooden café table",
+      "loading": "lazy",
+      "width": "800",
+      "height": "800",
+      "data-full-width": "4480",
+      "data-full-height": "5600"
+    },
+    {
+      "decoding": "async",
+      "data-full": "images/foret-gallery-salads-full.jpeg",
+      "src": "images/foret-gallery-salads-800.webp",
+      "srcset": "images/foret-gallery-salads-400.webp 400w, images/foret-gallery-salads-800.webp 800w",
+      "sizes": "(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px",
+      "alt": "Overhead view of salads, a croissant sandwich and a burger on a wooden table",
+      "loading": "lazy",
+      "width": "800",
+      "height": "800",
+      "data-full-width": "6720",
+      "data-full-height": "4480"
+    },
+    {
+      "decoding": "async",
+      "data-full": "images/guest-matcha-clear.webp",
+      "src": "images/guest-matcha-clear-800.webp",
+      "srcset": "images/guest-matcha-clear-400.webp 400w, images/guest-matcha-clear-800.webp 800w",
+      "sizes": "(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px",
+      "alt": "Foamy green matcha drink in a clear glass mug",
+      "loading": "lazy",
+      "width": "1254",
+      "height": "1254",
+      "data-full-width": "1254",
+      "data-full-height": "1254"
+    },
+    {
+      "decoding": "async",
+      "data-full": "images/foret-gallery-three-drinks-full.jpeg",
+      "src": "images/foret-gallery-three-drinks-800.webp",
+      "srcset": "images/foret-gallery-three-drinks-400.webp 400w, images/foret-gallery-three-drinks-800.webp 800w",
+      "sizes": "(max-width: 600px) calc(100vw - 40px), (max-width: 960px) calc((100vw - 88px) / 2), (max-width: 1480px) calc((100vw - 144px) / 3), 445px",
+      "alt": "Three café drinks on the counter: a red drink with celery, a green iced drink and a clear drink garnished with an orange slice",
+      "loading": "lazy",
+      "width": "800",
+      "height": "800",
+      "data-full-width": "4480",
+      "data-full-height": "6720"
+    }
+  ],
+  "address": [
+    "2 S Beaver Street, #170",
+    "Flagstaff, AZ 86001"
+  ],
+  "telephone": "(928) 214-7280",
+  "telephone_href": "tel:+19282147280",
+  "hours": "Every day · 8am–3pm",
+  "instagram": "https://www.instagram.com/foretflagstaff/",
+  "directions": "https://www.google.com/maps/dir/?api=1&destination=Foret+2+S+Beaver+St+170+Flagstaff+AZ+86001",
+  "advisories": [
+    "V = Vegan · GF = Gluten free · GFA = Gluten free option available.",
+    "Our kitchen handles gluten, nuts, dairy products, and other allergens. While we take all necessary precautions to prevent cross-contamination, there is still risk for those with severe allergies or sensitivities.",
+    "*Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness."
+  ],
+  "menu_notice": "Prices and availability may change.",
+  "palette": {
+    "white": "#ffffff",
+    "green": "#284a3e",
+    "hover": "#365f4e",
+    "text": "#44574d",
+    "ink": "#111111",
+    "line": "#dce4dc",
+    "soft": "#f3f6f4",
+    "backdrop": "#13291fcc",
+    "shadow": "#284a3e22"
+  }
+}
