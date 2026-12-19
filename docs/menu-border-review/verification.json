@@ -1,0 +1,206 @@
+{
+  "desktop": {
+    "categories": [
+      {
+        "slug": "breakfast",
+        "items": 14,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "16px 20px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "569px 569px"
+        }
+      },
+      {
+        "slug": "lunch",
+        "items": 4,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "16px 20px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "569px 569px"
+        }
+      },
+      {
+        "slug": "sides",
+        "items": 6,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "16px 20px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "569px 569px"
+        }
+      },
+      {
+        "slug": "cocktails",
+        "items": 7,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "16px 20px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "569px 569px"
+        }
+      },
+      {
+        "slug": "coffee",
+        "items": 11,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "16px 20px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "569px 569px"
+        }
+      },
+      {
+        "slug": "matcha-tea",
+        "items": 9,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "16px 20px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "569px 569px"
+        }
+      },
+      {
+        "slug": "juice-extras",
+        "items": 7,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "16px 20px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "569px 569px"
+        }
+      }
+    ],
+    "widths": [
+      320,
+      360,
+      412,
+      760,
+      960,
+      1440,
+      1920
+    ],
+    "exactMenuItems": 58,
+    "breakfastItems": 14,
+    "categoryNavigation": true,
+    "errors": [],
+    "missing": []
+  },
+  "android": {
+    "categories": [
+      {
+        "slug": "breakfast",
+        "items": 14,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "8px 14px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "342px"
+        }
+      },
+      {
+        "slug": "lunch",
+        "items": 4,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "8px 14px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "342px"
+        }
+      },
+      {
+        "slug": "sides",
+        "items": 6,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "8px 14px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "342px"
+        }
+      },
+      {
+        "slug": "cocktails",
+        "items": 7,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "8px 14px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "342px"
+        }
+      },
+      {
+        "slug": "coffee",
+        "items": 11,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "8px 14px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "342px"
+        }
+      },
+      {
+        "slug": "matcha-tea",
+        "items": 9,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "8px 14px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "342px"
+        }
+      },
+      {
+        "slug": "juice-extras",
+        "items": 7,
+        "box": {
+          "border": "1px",
+          "color": "rgba(40, 74, 62, 0.22)",
+          "radius": "2px",
+          "padding": "8px 14px",
+          "background": "rgb(255, 255, 255)",
+          "columns": "342px"
+        }
+      }
+    ],
+    "widths": [
+      320,
+      360,
+      412,
+      760,
+      960,
+      1440,
+      1920
+    ],
+    "exactMenuItems": 58,
+    "breakfastItems": 14,
+    "categoryNavigation": true,
+    "errors": [],
+    "missing": []
+  }
+}
