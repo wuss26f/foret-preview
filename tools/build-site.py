@@ -38,7 +38,7 @@ TRANSITION_EVENTS = """<script>(()=>{let restore=()=>{};for(const type of ['page
 def shell(file, title, active, content, description, gallery=False):
     prefix='../'*len(Path(file).parent.parts) or './'
     html=f'''<!doctype html>
-<html lang="en"><head><meta charset="UTF-8">{TRANSITION_EVENTS}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{e(description)}"><title>{e(title)} | Forêt Flagstaff</title><link rel="stylesheet" href="{prefix}site.css?v=6"></head>
+<html lang="en"><head><meta charset="UTF-8">{TRANSITION_EVENTS}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{e(description)}"><title>{e(title)} | Forêt Flagstaff</title><link rel="stylesheet" href="{prefix}site.css?v=7"></head>
 <body data-page="{active}" data-root="{prefix}"><a class="skip" href="#main">Skip to content</a>{header(prefix,active)}<main id="main" tabindex="-1">{content}</main>{footer(prefix)}<script src="{prefix}navigation.js?v=3" defer></script>'''+(f'<script src="{prefix}hero-slideshow.js?v=1" defer></script><script src="{prefix}gallery.js?v=4" defer></script>' if gallery else '')+'</body></html>\n'
     target=ROOT/file;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(html)
 def menu_page(file, category):

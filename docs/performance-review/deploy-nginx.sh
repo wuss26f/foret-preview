@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# For a later approved deployment AFTER the navigation-refinement PR is merged. Not run by Codex.
+# For a later approved deployment AFTER the menu-border PR is merged. Not run by Codex.
 set -euo pipefail
 site_source=/home/wuss26f/foret-preview
 site_target=/var/www/foretflagstaff
@@ -20,7 +20,7 @@ grep -q 'class="wrap home-gallery"' "$site_source/index.html"
 test -f "$site_source/hero-slideshow.js"
 grep -q 'id="hours-location"' "$site_source/index.html"
 
-grep -q 'site.css?v=6' "$site_source/index.html"
+grep -q 'site.css?v=7' "$site_source/index.html"
 grep -q 'About forêt' "$site_source/about/index.html"
 sudo nginx -t
 site_backup="/var/backups/foretflagstaff/$(date +%Y%m%d-%H%M%S)"
